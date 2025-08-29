@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-blue-100 to-blue-200 min-h-screen flex items-center justify-center font-sans">
+
+  <div class="bg-white p-10 rounded-3xl shadow-xl w-full max-w-md">
+    <h1 class="text-3xl font-bold text-center text-blue-700 mb-6">Sign Up</h1>
+    
+    <form method="POST" class="space-y-4">
+      {% csrf_token %}
+      {{ form.non_field_errors }}
+
+      <div>
+        {{ form.username.label_tag }}
+        {{ form.username }}
+        <p class="text-red-500 text-sm">{{ form.username.errors }}</p>
+      </div>
+
+      <div>
+        {{ form.email.label_tag }}
+        {{ form.email }}
+        <p class="text-red-500 text-sm">{{ form.email.errors }}</p>
+      </div>
+
+      <div>
+        {{ form.password1.label_tag }}
+        {{ form.password1 }}
+        <p class="text-red-500 text-sm">{{ form.password1.errors }}</p>
+      </div>
+
+      <div>
+        {{ form.password2.label_tag }}
+        {{ form.password2 }}
+        <p class="text-red-500 text-sm">{{ form.password2.errors }}</p>
+      </div>
+
+      <div>
+        {{ form.role.label_tag }}
+        {{ form.role }}
+        <p class="text-red-500 text-sm">{{ form.role.errors }}</p>
+      </div>
+
+      <div>
+        {{ form.license_number.label_tag }}
+        {{ form.license_number }}
+        <p class="text-red-500 text-sm">{{ form.license_number.errors }}</p>
+      </div>
+
+      <button type="submit" class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition duration-300 font-semibold">Sign Up</button>
+    </form>
+
+    <p class="mt-4 text-center text-gray-500 text-sm">
+      Already have an account? <a href="{% url 'login' %}" class="text-blue-600 font-medium hover:underline">Login</a>
+    </p>
+  </div>
+
+</body>
+</html>

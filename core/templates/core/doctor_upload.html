@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload Prescription</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blue-50 via-white to-blue-100 flex items-center justify-center p-6">
+
+  <div class="w-full max-w-3xl bg-white rounded-3xl shadow-2xl p-10 border border-blue-100">
+    
+    <!-- Logo / Title -->
+    <div class="text-center mb-8">
+      <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gradient-to-br from-blue-500 to-teal-400 text-white shadow-lg mb-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      </div>
+      <h1 class="text-3xl font-extrabold text-gray-800">Prescription Upload</h1>
+      <p class="text-gray-500 text-sm mt-1">Upload or paste prescription text for instant analysis</p>
+    </div>
+
+    <!-- Form -->
+    <form method="post" enctype="multipart/form-data" class="grid gap-6">
+      {% csrf_token %}
+
+      <!-- Patient Name -->
+      <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Patient Name</label>
+        {{ form.patient_name }}
+      </div>
+
+      <!-- Patient Age -->
+      <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Patient Age</label>
+        {{ form.patient_age }}
+      </div>
+
+      <!-- Condition -->
+      <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Health Condition</label>
+        {{ form.health_condition }}
+      </div>
+
+      <!-- Upload PDF -->
+      <div class="bg-blue-50 border border-dashed border-blue-300 rounded-xl p-6 text-center hover:bg-blue-100 transition cursor-pointer">
+        <label class="block text-sm font-semibold text-gray-700 mb-2">Upload Prescription (PDF)</label>
+        {{ form.uploaded_file }}
+      </div>
+
+      <!-- Or Paste -->
+      <div>
+        <label class="block text-sm font-semibold text-gray-700 mb-1">Or Paste Text</label>
+        {{ form.free_text }}
+      </div>
+
+      <!-- Buttons -->
+      <div class="flex gap-4 justify-center mt-6">
+        <button class="px-8 py-3 rounded-xl bg-gradient-to-r from-blue-600 to-teal-500 hover:from-blue-700 hover:to-teal-600 text-white font-semibold shadow-md transition">
+          Save & Analyze
+        </button>
+        <button type="button" id="btnExtract" 
+                class="px-8 py-3 rounded-xl bg-gray-200 hover:bg-gray-300 font-semibold shadow-md transition">
+          Quick Extract (AJAX)
+        </button>
+      </div>
+
+      <!-- Extract Results -->
+      <div id="extractResults" class="mt-6 hidden bg-blue-50 border border-blue-200 rounded-xl p-4 text-sm text-gray-700 shadow-inner"></div>
+    </form>
+  </div>
+
+  <script>
+    // Auto style all form fields with Tailwind
+    document.querySelectorAll("input, textarea, select").forEach(el => {
+      el.classList.add(
+        "w-full", "border", "border-gray-300", "rounded-xl", "p-3",
+        "focus:ring-2", "focus:ring-blue-500", "focus:outline-none", "transition"
+      );
+    });
+
+    // AJAX Quick Extract logic
+    document.addEventListener("DOMContentLoaded", () => {
+      const btn = document.getElementById("btnExtract");
+      if (!btn) return;
+
+      btn.addEventListener("click", async () => {
+        const textarea = document.querySelector("textarea[name='free_text']");
+        const text = textarea ? textarea.value.trim() : "";
+        const tokenEl = document.querySelector("input[name='csrfmiddlewaretoken']");
+        const token = tokenEl ? tokenEl.value : "";
+
+        const box = document.getElementById("extractResults");
+
+        if (!text) {
+          box.innerHTML = `<p class="text-red-600 font-medium">⚠️ Please enter or paste prescription text first.</p>`;
+          box.classList.remove("hidden");
+          return;
+        }
+
+        try {
+          const form = new FormData();
+          form.append("text", text);
+
+          const res = await fetch("/api/extract/", {
+            method: "POST",
+            headers: { "X-CSRFToken": token },
+            body: form
+          });
+          const data = await res.json();
+
+          if (data.items && data.items.length > 0) {
+            let list = data.items.map(i => `
+              <li class="bg-white rounded-lg shadow px-4 py-2 border-l-4 border-blue-500">
+                <span class="font-semibold text-gray-800">${i.drug_name}</span>
+                ${i.dosage ? `<span class="text-gray-600"> — ${i.dosage}</span>` : ""}
+                ${i.frequency ? `<span class="ml-2 text-sm text-blue-600">(${i.frequency})</span>` : ""}
+                ${i.duration ? `<span class="ml-2 text-sm text-green-600">[${i.duration}]</span>` : ""}
+              </li>
+            `).join("");
+
+            box.innerHTML = `
+              <h3 class="font-bold text-gray-800 mb-2">Extracted Drugs:</h3>
+              <ul class="space-y-2">${list}</ul>
+            `;
+          } else {
+            box.innerHTML = `<p class="text-gray-600">No drug names detected.</p>`;
+          }
+          box.classList.remove("hidden");
+        } catch (err) {
+          console.error("Extract error", err);
+          box.innerHTML = `<p class="text-red-600 font-medium">❌ Something went wrong while extracting.</p>`;
+          box.classList.remove("hidden");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

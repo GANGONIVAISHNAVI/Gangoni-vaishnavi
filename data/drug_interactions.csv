@@ -1,0 +1,21 @@
+drug_a,drug_b,severity,mechanism,clinical_management,source
+Aspirin,Warfarin,High,Increased anticoagulant effect leading to bleeding risk,"Monitor INR closely, adjust warfarin dose if needed",FDA
+Ibuprofen,Lisinopril,Moderate,Reduced antihypertensive effect due to NSAID interaction,"Monitor blood pressure, consider alternative analgesic",Medscape
+Simvastatin,Grapefruit Juice,High,Inhibition of CYP3A4 leading to increased statin levels,Avoid grapefruit juice during therapy,Drugs.com
+Metformin,Cimetidine,Moderate,Reduced renal clearance of metformin,"Monitor for lactic acidosis symptoms, adjust dose",PubMed
+Digoxin,Amiodarone,High,Amiodarone increases digoxin plasma concentration,"Monitor digoxin levels, adjust dose as necessary",FDA
+Fluoxetine,Tramadol,High,Increased risk of serotonin syndrome,"Monitor for serotonin toxicity, avoid combination if possible",Lexicomp
+Clopidogrel,Omeprazole,Moderate,Omeprazole inhibits CYP2C19 reducing clopidogrel activation,"Consider alternative PPI (e.g., pantoprazole)",Drugs.com
+Lithium,Thiazide diuretics,High,Reduced renal clearance of lithium,"Monitor lithium levels closely, adjust dose",Medscape
+Theophylline,Ciprofloxacin,High,Ciprofloxacin reduces theophylline metabolism,"Monitor theophylline levels, adjust dose",FDA
+Methotrexate,NSAIDs,High,Reduced renal clearance increasing methotrexate toxicity,Avoid combination or monitor closely,PubMed
+Paracetamol,Ibuprofen,Moderate,Increased risk of kidney damage,Monitor renal function closely,DrugBank
+Aspirin,Ibuprofen,Severe,Competitive inhibition at COX enzymes,Avoid concurrent use,PubMed
+Amoxicillin,Azithromycin,Mild,Altered gut flora,Monitor for diarrhea,Medline
+Ciprofloxacin,Metformin,Moderate,Reduced renal clearance of metformin,Monitor blood glucose,DrugBank
+Atorvastatin,Azithromycin,Severe,Risk of rhabdomyolysis,Avoid co-administration,FDA
+Omeprazole,Ciprofloxacin,Moderate,Reduced ciprofloxacin absorption,Separate dosing by 2 hours,Medscape
+Lisinopril,Ibuprofen,Severe,Reduced antihypertensive effect,Monitor blood pressure,PubMed
+Metformin,Omeprazole,Mild,Possible altered absorption,Monitor glucose levels,Medline
+Paracetamol,Aspirin,Moderate,Increased risk of bleeding,Use lowest effective dose,DrugBank
+Atorvastatin,Lisinopril,Mild,No major interaction,Monitor patient,WHO

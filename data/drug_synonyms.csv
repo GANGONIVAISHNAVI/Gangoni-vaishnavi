@@ -1,0 +1,511 @@
+canonical_name,synonym
+Paracetamol,Acetaminophen
+Ibuprofen,Advil
+Aspirin,Acetylsalicylic Acid
+Amoxicillin,Amoxil
+Azithromycin,Zithromax
+Ciprofloxacin,Cipro
+Metformin,Glucophage
+Atorvastatin,Lipitor
+Omeprazole,Prilosec
+Lisinopril,Zestril
+Acetaminophen,Paracetamol
+Acetaminophen,Tylenol
+Acetaminophen,Panadol
+Acetaminophen,APAP
+Ibuprofen,Advil
+Ibuprofen,Motrin
+Ibuprofen,Nurofen
+Ibuprofen,Brufen
+Aspirin,Acetylsalicylic acid
+Aspirin,ASA
+Aspirin,Disprin
+Aspirin,Ecotrin
+Naproxen,Aleve
+Naproxen,Naprosyn
+Naproxen,Anaprox
+Naproxen,Flanax
+Diclofenac,Voltaren
+Diclofenac,Cataflam
+Diclofenac,Zorvolex
+Diclofenac,Diclomax
+Celecoxib,Celebrex
+Celecoxib,COX-2 inhibitor
+Celecoxib,Celecox
+Celecoxib,Cobix
+Indomethacin,Indocin
+Indomethacin,Indocid
+Indomethacin,Indometacin
+Indomethacin,Microcid
+Ketorolac,Toradol
+Ketorolac,Acular
+Ketorolac,Dolac
+Ketorolac,Ketanov
+Meloxicam,Mobic
+Meloxicam,Melonex
+Meloxicam,Melflam
+Meloxicam,Melox
+Etodolac,Lodine
+Etodolac,Etogesic
+Etodolac,Etostar
+Etodolac,Etova
+Piroxicam,Feldene
+Piroxicam,Pirox
+Piroxicam,Piroxicam Beta Cyclodextrin
+Piroxicam,Dolonex
+Oxaprozin,Daypro
+Oxaprozin,Duraprox
+Oxaprozin,Oxa
+Oxaprozin,Proxine
+Hydrocodone,Vicodin
+Hydrocodone,Norco
+Hydrocodone,Lortab
+Hydrocodone,Zohydro
+Oxycodone,OxyContin
+Oxycodone,Percocet
+Oxycodone,Roxicodone
+Oxycodone,Endone
+Morphine,MS Contin
+Morphine,Kadian
+Morphine,Morphabond
+Morphine,Avinza
+Codeine,Tylenol with Codeine
+Codeine,Tuxarin
+Codeine,Codryl
+Codeine,Methylmorphine
+Tramadol,Ultram
+Tramadol,ConZip
+Tramadol,Tramal
+Tramadol,Tramazac
+Fentanyl,Duragesic
+Fentanyl,Actiq
+Fentanyl,Sublimaze
+Fentanyl,Fentanyl Citrate
+Buprenorphine,Subutex
+Buprenorphine,Suboxone
+Buprenorphine,Butrans
+Buprenorphine,Temgesic
+Naloxone,Narcan
+Naloxone,Evzio
+Naloxone,Nalone
+Naloxone,Nalox
+Naltrexone,Vivitrol
+Naltrexone,ReVia
+Naltrexone,Depade
+Naltrexone,Naltima
+Diphenhydramine,Benadryl
+Diphenhydramine,Nytol
+Diphenhydramine,Unisom gelcaps
+Diphenhydramine,Dimedrol
+Cetirizine,Zyrtec
+Cetirizine,Cetzine
+Cetirizine,Reactine
+Cetirizine,Allercet
+Loratadine,Claritin
+Loratadine,Lora
+Loratadine,Alavert
+Loratadine,Lorfast
+Fexofenadine,Allegra
+Fexofenadine,Telfast
+Fexofenadine,Fexo
+Fexofenadine,Fexon
+Levocetirizine,Xyzal
+Levocetirizine,Levocet
+Levocetirizine,Zyxem
+Levocetirizine,Teczine
+Montelukast,Singulair
+Montelukast,Montair
+Montelukast,Montek
+Montelukast,Montelo-10
+Pseudoephedrine,Sudafed
+Pseudoephedrine,PSE
+Pseudoephedrine,Suda
+Pseudoephedrine,Novafed
+Phenylephrine,Neo-Synephrine
+Phenylephrine,PE
+Phenylephrine,Dristan
+Phenylephrine,Coricidin PE
+Oxymetazoline,Afrin
+Oxymetazoline,Dristan nasal
+Oxymetazoline,Nasivion
+Oxymetazoline,Vicks Sinex
+Salbutamol,Albuterol
+Salbutamol,Ventolin
+Salbutamol,ProAir
+Salbutamol,Proventil
+Levalbuterol,Xopenex
+Levalbuterol,Levosalbutamol
+Levalbuterol,Levolin
+Levalbuterol,Zemax
+Ipratropium,Atrovent
+Ipratropium,Ipravent
+Ipratropium,Rinatec
+Ipratropium,Apovent
+Tiotropium,Spiriva
+Tiotropium,Tiova
+Tiotropium,Braltus
+Tiotropium,Tudorza Pressair
+Budesonide,Entocort
+Budesonide,Pulmicort
+Budesonide,Budecort
+Budesonide,Symbicort (with formoterol)
+Fluticasone,Flonase
+Fluticasone,Flovent
+Fluticasone,Seretide (with salmeterol)
+Fluticasone,Cutivate
+Mometasone,Nasonex
+Mometasone,Asmanex
+Mometasone,Elocon
+Mometasone,Furamist
+Beclomethasone,Qvar
+Beclomethasone,Beclate
+Beclomethasone,Beconase
+Beclomethasone,Clenil
+Prednisone,Deltasone
+Prednisone,Prednisolone precursor
+Prednisone,Meticorten
+Prednisone,Orasone
+Prednisolone,Omnipred
+Prednisolone,Pred Forte
+Prednisolone,Pediapred
+Prednisolone,Deltacortril
+Dexamethasone,Decadron
+Dexamethasone,Dexona
+Dexamethasone,Maxidex
+Dexamethasone,Ozurdex
+Hydrocortisone,Cortef
+Hydrocortisone,Solu-Cortef
+Hydrocortisone,Anusol HC
+Hydrocortisone,Locoid
+Methylprednisolone,Medrol
+Methylprednisolone,Solu-Medrol
+Methylprednisolone,Depo-Medrol
+Methylprednisolone,MePred
+Azithromycin,Zithromax
+Azithromycin,Azithro
+Azithromycin,Azee
+Azithromycin,Z-Pak
+Amoxicillin,Amoxil
+Amoxicillin,Moxatag
+Amoxicillin,Trimox
+Amoxicillin,Alphamox
+Amoxicillin/Clavulanate,Augmentin
+Amoxicillin/Clavulanate,Co-amoxiclav
+Amoxicillin/Clavulanate,Amoclav
+Amoxicillin/Clavulanate,Curam
+Ampicillin,Principen
+Ampicillin,Omnipen
+Ampicillin,Campicillin
+Ampicillin,Penbritin
+Penicillin V,Phenoxymethylpenicillin
+Penicillin V,Pen-Vee K
+Penicillin V,Veetids
+Penicillin V,Pen VK
+Penicillin G,Benzylpenicillin
+Penicillin G,Crystapen
+Penicillin G,Pfizerpen
+Penicillin G,PenG
+Cefalexin,Cephalexin
+Cefalexin,Keflex
+Cefalexin,Ceporex
+Cefalexin,Sporidex
+Cefuroxime,Zinacef
+Cefuroxime,Ceftin
+Cefuroxime,Taxim
+Cefuroxime,Aurocef
+Ceftriaxone,Rocephin
+Ceftriaxone,Monocef
+Ceftriaxone,Triaxone
+Ceftriaxone,Cefaxone
+Cefixime,Suprax
+Cefixime,Taxim O
+Cefixime,Zifi
+Cefixime,Cefspan
+Cefpodoxime,Vantin
+Cefpodoxime,Cepodem
+Cefpodoxime,Monocef-O
+Cefpodoxime,Ofoxime
+Ciprofloxacin,Cipro
+Ciprofloxacin,Ciplox
+Ciprofloxacin,Cetraxal
+Ciprofloxacin,Proquin XR
+Levofloxacin,Levaquin
+Levofloxacin,Levoflox
+Levofloxacin,Tavanic
+Levofloxacin,Quixin
+Moxifloxacin,Avelox
+Moxifloxacin,Moxi
+Moxifloxacin,Moflox
+Moxifloxacin,Vigamox
+Ofloxacin,Floxin
+Ofloxacin,Oflox
+Ofloxacin,Ocuflox
+Ofloxacin,Tarivid
+Doxycycline,Vibramycin
+Doxycycline,Doxylin
+Doxycycline,Doxy
+Doxycycline,Monodox
+Minocycline,Minocin
+Minocycline,Solodyn
+Minocycline,Minoz
+Minocycline,Triafine
+Tetracycline,Achromycin
+Tetracycline,Tetran
+Tetracycline,Sumycin
+Tetracycline,Hostacycline
+Clarithromycin,Biaxin
+Clarithromycin,Klaricid
+Clarithromycin,Klaric
+Clarithromycin,Cla
+Erythromycin,Erythrocin
+Erythromycin,Ery-Tab
+Erythromycin,Erythro
+Erythromycin,Ilosone
+Clindamycin,Cleocin
+Clindamycin,Dalacin
+Clindamycin,Clinda
+Clindamycin,Evoclin
+Metronidazole,Flagyl
+Metronidazole,Metrogyl
+Metronidazole,Metro
+Metronidazole,Protostat
+Nitrofurantoin,Macrobid
+Nitrofurantoin,Macrodantin
+Nitrofurantoin,Furadantin
+Nitrofurantoin,Niftran
+Trimethoprim,TMP
+Trimethoprim,Proloprim
+Trimethoprim,Trimpex
+Trimethoprim,Primsol
+Sulfamethoxazole/Trimethoprim,Co-trimoxazole
+Sulfamethoxazole/Trimethoprim,Bactrim
+Sulfamethoxazole/Trimethoprim,Septra
+Sulfamethoxazole/Trimethoprim,Cotrim
+Linezolid,Zyvox
+Linezolid,Linox
+Linezolid,Lizolid
+Linezolid,Zyvoxid
+Vancomycin,Vancocin
+Vancomycin,Vancoled
+Vancomycin,Vanlid
+Vancomycin,Vancored
+Meropenem,Meronem
+Meropenem,Merrem
+Meropenem,Merocid
+Meropenem,Mero
+Imipenem/Cilastatin,Primaxin
+Imipenem/Cilastatin,Imicin
+Imipenem/Cilastatin,Imipen
+Imipenem/Cilastatin,Tazact-IC
+Piperacillin/Tazobactam,Zosyn
+Piperacillin/Tazobactam,Tazocin
+Piperacillin/Tazobactam,Piptaz
+Piperacillin/Tazobactam,Tazact
+Aztreonam,Azactam
+Aztreonam,Aztre
+Aztreonam,Azinam
+Aztreonam,Cayston
+Gentamicin,Garamycin
+Gentamicin,Gentacin
+Gentamicin,Gentamycin
+Gentamicin,Cidomycin
+Amikacin,Amikin
+Amikacin,Amikacin Sulfate
+Amikacin,Amik
+Amikacin,Biklin
+Tobramycin,Tobrex
+Tobramycin,Nebcin
+Tobramycin,Tobi
+Tobramycin,Braltus Tobra
+Streptomycin,SM
+Streptomycin,Strep
+Streptomycin,Strept
+Streptomycin,Strepto
+Rifampicin,Rifampin
+Rifampicin,Rifadin
+Rifampicin,R-Cin
+Rifampicin,Rif
+Isoniazid,INH
+Isoniazid,Nydrazid
+Isoniazid,Isonex
+Isoniazid,Isokin
+Pyrazinamide,PZA
+Pyrazinamide,Pyrizinamide
+Pyrazinamide,Zinamide
+Pyrazinamide,Rifazinamide
+Ethambutol,Myambutol
+Ethambutol,EMB
+Ethambutol,Etbutol
+Ethambutol,Combutol
+Oseltamivir,Tamiflu
+Oseltamivir,Oselt
+Oseltamivir,Fluvir
+Oseltamivir,Antiflu
+Acyclovir,Aciclovir
+Acyclovir,Zovirax
+Acyclovir,Acivir
+Acyclovir,Herpex
+Valacyclovir,Valtrex
+Valacyclovir,Valcivir
+Valacyclovir,Valavir
+Valacyclovir,Valacyclovir Hydrochloride
+Ganciclovir,Cytovene
+Ganciclovir,Gan
+Ganciclovir,Gancyclovir
+Ganciclovir,Ganc
+Valganciclovir,Valcyte
+Valganciclovir,Virgan
+Valganciclovir,Valgan
+Valganciclovir,Valganiciclovir
+Fluconazole,Diflucan
+Fluconazole,Flucos
+Fluconazole,Fluka
+Fluconazole,Zocon
+Itraconazole,Sporanox
+Itraconazole,Itaspor
+Itraconazole,Canditral
+Itraconazole,Itrasys
+Ketoconazole,Nizoral
+Ketoconazole,Ketozole
+Ketoconazole,Keto
+Ketoconazole,Sebizole
+Voriconazole,Vfend
+Voriconazole,Vorier
+Voriconazole,Voritek
+Voriconazole,Vorizol
+Terbinafine,Lamisil
+Terbinafine,Tergosil
+Terbinafine,Tebina
+Terbinafine,Sebifin
+Nystatin,Mycostatin
+Nystatin,Nyst
+Nystatin,Nilstat
+Nystatin,Nystan
+Metformin,Glucophage
+Metformin,Glyciphage
+Metformin,Met
+Metformin,Fortamet
+Glimepiride,Amaryl
+Glimepiride,Glimi
+Glimepiride,Glim
+Glimepiride,Glimy
+Gliclazide,Diamicron
+Gliclazide,Glyade
+Gliclazide,Glic
+Gliclazide,Reclide
+Glibenclamide,Glyburide
+Glibenclamide,Daonil
+Glibenclamide,Micronase
+Glibenclamide,Semi-Daonil
+Sitagliptin,Januvia
+Sitagliptin,Istamet (with metformin)
+Sitagliptin,Jalra (vildagliptin alt)
+Sitagliptin,Janumet (with metformin)
+Vildagliptin,Galvus
+Vildagliptin,Zomelis
+Vildagliptin,Vil
+Vildagliptin,Jalra
+Linagliptin,Tradjenta
+Linagliptin,Trajenta
+Linagliptin,Lina
+Linagliptin,Ondero
+Dapagliflozin,Farxiga
+Dapagliflozin,Forxiga
+Dapagliflozin,Dapa
+Dapagliflozin,Xigduo (with metformin)
+Empagliflozin,Jardiance
+Empagliflozin,Glyxambi (with linagliptin)
+Empagliflozin,Synjardy (with metformin)
+Empagliflozin,Empa
+Canagliflozin,Invokana
+Canagliflozin,Vokanamet (with metformin)
+Canagliflozin,Cana
+Canagliflozin,Sulisent
+Pioglitazone,Actos
+Pioglitazone,PIO
+Pioglitazone,Piosys
+Pioglitazone,Pioz
+Rosiglitazone,Avandia
+Rosiglitazone,Rosig
+Rosiglitazone,Rozucor
+Rosiglitazone,Rosi
+Insulin glargine,Lantus
+Insulin glargine,Basaglar
+Insulin glargine,Toujeo
+Insulin glargine,Glaritus
+Insulin aspart,NovoRapid
+Insulin aspart,Fiasp
+Insulin aspart,Novolog
+Insulin aspart,Aspartate insulin
+Insulin lispro,Humalog
+Insulin lispro,Lispro insulin
+Insulin lispro,Admelog
+Insulin lispro,Insulin Lys(B28)Pro(B29)
+Levothyroxine,Thyroxine
+Levothyroxine,Eltroxin
+Levothyroxine,Synthroid
+Levothyroxine,Thyronorm
+Liothyronine,T3
+Liothyronine,Cytomel
+Liothyronine,Liotrix component
+Liothyronine,Triiodothyronine
+Atorvastatin,Lipitor
+Atorvastatin,Atorva
+Atorvastatin,Storvas
+Atorvastatin,Aztor
+Rosuvastatin,Crestor
+Rosuvastatin,Rozat
+Rosuvastatin,Rosu
+Rosuvastatin,Rosuvas
+Simvastatin,Zocor
+Simvastatin,Simva
+Simvastatin,Simvotin
+Simvastatin,Simlo
+Pravastatin,Pravachol
+Pravastatin,Praava
+Pravastatin,Pravas
+Pravastatin,Lipel
+Ezetimibe,Zetia
+Ezetimibe,Eze
+Ezetimibe,Ezimib
+Ezetimibe,Ezentia
+Fenofibrate,Tricor
+Fenofibrate,Fenolip
+Fenofibrate,Lipicard
+Fenofibrate,Triglide
+Gemfibrozil,Lopid
+Gemfibrozil,Gemcip
+Gemfibrozil,Gemf
+Gemfibrozil,Gemicin
+Losartan,Cozaar
+Losartan,Losar
+Losartan,Arbistar
+Losartan,Repace
+Valsartan,Diovan
+Valsartan,Valzaar
+Valsartan,Valtan
+Valsartan,Exforge (with amlodipine)
+Olmesartan,Benicar
+Olmesartan,Olmecip
+Olmesartan,Olmezest
+Olmesartan,Olmax
+Telmisartan,Micardis
+Telmisartan,Telma
+Telmisartan,Telsar
+Telmisartan,Telu
+Candesartan,Atacand
+Candesartan,Candesar
+Candesartan,Candelong
+Candesartan,Candistat
+Amlodipine,Norvasc
+Amlodipine,Amlong
+Amlodipine,Amlo
+Amlodipine,Amlopres
+Nifedipine,Adalat
+Nifedipine,Procardia
+Nifedipine,Nicardia
+Nifedipine,Depin
+Diltiazem,Cardizem
+Diltiazem,Dilt-CD
+Diltiazem,Tiazac
+Diltiazem,Angizem

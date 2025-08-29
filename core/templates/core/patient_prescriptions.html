@@ -1,0 +1,27 @@
+{% extends 'core/base.html' %}
+{% block content %}
+<h1 class="text-2xl font-bold mb-4">Your Prescriptions</h1>
+
+<div class="grid gap-4">
+  {% for p in prescriptions %}
+  <a href="{% url 'patient_report_detail' p.id %}" class="block p-4 bg-white rounded-2xl shadow hover:shadow-md">
+    <div class="flex justify-between items-center">
+      <div class="font-medium">{{ p.patient_name }} — <span class="text-gray-500">{{ p.created_at|date:"Y-m-d" }}</span></div>
+      <div>
+        {% if p.report %}
+          {% if p.report.ok %}
+            <span class="px-2 py-1 rounded-lg text-xs bg-green-100 text-green-700">SAFE</span>
+          {% else %}
+            <span class="px-2 py-1 rounded-lg text-xs bg-red-100 text-red-700">ATTENTION</span>
+          {% endif %}
+        {% else %}
+          <span class="px-2 py-1 rounded-lg text-xs bg-yellow-100 text-yellow-700">ANALYZING</span>
+        {% endif %}
+      </div>
+    </div>
+  </a>
+  {% empty %}
+  <div class="text-gray-500">No prescriptions available yet.</div>
+  {% endfor %}
+</div>
+{% endblock %}

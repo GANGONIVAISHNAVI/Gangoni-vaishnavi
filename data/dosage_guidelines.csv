@@ -1,0 +1,511 @@
+drug_name,age_min,age_max,recommended_dose,unit,frequency,max_daily_dose,notes,source
+Paracetamol,12,65,500,mg,Every 6h,4000 mg,Take after food,FDA
+Ibuprofen,12,65,200,mg,Every 6h,1200 mg,Use lowest effective dose,DrugBank
+Aspirin,18,65,325,mg,Once daily,325 mg,Avoid in children,CDC
+Amoxicillin,5,65,500,mg,Every 8h,1500 mg,For bacterial infections,Medscape
+Azithromycin,12,65,500,mg,Once daily,500 mg,Complete full course,PubMed
+Ciprofloxacin,18,65,250,mg,Every 12h,1000 mg,Avoid dairy products,FDA
+Metformin,18,65,500,mg,Every 12h,2000 mg,Take with food,WHO
+Atorvastatin,18,65,10,mg,Once daily,80 mg,Take at night,DrugBank
+Omeprazole,18,65,20,mg,Once daily,40 mg,Take before meals,Medline
+Lisinopril,18,65,10,mg,Once daily,40 mg,Monitor blood pressure,FDA
+Omeprazole,41,65,610,mg,every 6 hours,2440,Take on empty stomach,clinical_reference
+Cetirizine,13,17,176,mg,once daily,528,Avoid alcohol,clinical_reference
+Losartan,66,90,964,mg,once daily,1928,Take after meals,clinical_reference
+Ciprofloxacin,0,2,385,mg,every 8 hours,1155,Consult doctor if symptoms persist,clinical_reference
+Paracetamol,66,90,477,mg,once daily,1908,Consult doctor if symptoms persist,clinical_reference
+Omeprazole,13,17,495,mg,once daily,1980,Take after meals,clinical_reference
+Atorvastatin,18,40,253,mg,every 6 hours,1012,May cause drowsiness,clinical_reference
+Ibuprofen,3,12,479,mg,every 6 hours,958,Take after meals,clinical_reference
+Metformin,3,12,259,mg,twice daily,518,Avoid alcohol,clinical_reference
+Ibuprofen,3,12,588,mg,once daily,2352,Take after meals,clinical_reference
+Amlodipine,41,65,922,mg,once daily,2766,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,0,2,428,mg,once daily,1712,Take after meals,clinical_reference
+Omeprazole,41,65,767,mg,every 8 hours,1534,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,18,40,244,mg,every 8 hours,732,May cause drowsiness,clinical_reference
+Atorvastatin,41,65,529,mg,every 6 hours,1587,Take after meals,clinical_reference
+Amlodipine,66,90,646,mg,twice daily,1292,Monitor liver function,clinical_reference
+Atorvastatin,18,40,962,mg,once daily,1924,Avoid alcohol,clinical_reference
+Ciprofloxacin,0,2,97,mg,once daily,388,Take on empty stomach,clinical_reference
+Cetirizine,18,40,873,mg,every 6 hours,1746,Avoid alcohol,clinical_reference
+Amoxicillin,3,12,566,mg,twice daily,2264,Take on empty stomach,clinical_reference
+Metformin,3,12,422,mg,twice daily,844,May cause drowsiness,clinical_reference
+Amlodipine,13,17,666,mg,twice daily,1998,Monitor liver function,clinical_reference
+Paracetamol,13,17,186,mg,once daily,744,Take after meals,clinical_reference
+Atorvastatin,0,2,200,mg,once daily,400,Take on empty stomach,clinical_reference
+Ciprofloxacin,0,2,986,mg,once daily,3944,Avoid alcohol,clinical_reference
+Omeprazole,41,65,482,mg,twice daily,964,Take on empty stomach,clinical_reference
+Amlodipine,3,12,353,mg,every 8 hours,1412,Take on empty stomach,clinical_reference
+Amlodipine,0,2,507,mg,twice daily,1521,Consult doctor if symptoms persist,clinical_reference
+Atorvastatin,18,40,614,mg,every 8 hours,2456,Consult doctor if symptoms persist,clinical_reference
+Amoxicillin,66,90,369,mg,every 8 hours,1107,Consult doctor if symptoms persist,clinical_reference
+Omeprazole,18,40,540,mg,every 6 hours,1080,Consult doctor if symptoms persist,clinical_reference
+Losartan,0,2,765,mg,every 8 hours,3060,Monitor liver function,clinical_reference
+Paracetamol,0,2,493,mg,every 6 hours,1972,May cause drowsiness,clinical_reference
+Amoxicillin,0,2,557,mg,every 6 hours,1671,May cause drowsiness,clinical_reference
+Omeprazole,13,17,636,mg,every 8 hours,1272,Take after meals,clinical_reference
+Losartan,41,65,606,mg,once daily,2424,Take after meals,clinical_reference
+Cetirizine,3,12,720,mg,every 8 hours,2160,Avoid alcohol,clinical_reference
+Cetirizine,18,40,426,mg,every 6 hours,1704,Monitor liver function,clinical_reference
+Ibuprofen,66,90,127,mg,twice daily,254,Take after meals,clinical_reference
+Cetirizine,0,2,81,mg,every 8 hours,324,Consult doctor if symptoms persist,clinical_reference
+Omeprazole,18,40,261,mg,every 8 hours,1044,Consult doctor if symptoms persist,clinical_reference
+Losartan,18,40,870,mg,twice daily,1740,Avoid alcohol,clinical_reference
+Losartan,3,12,776,mg,once daily,1552,Consult doctor if symptoms persist,clinical_reference
+Amoxicillin,0,2,884,mg,every 8 hours,3536,Avoid alcohol,clinical_reference
+Amoxicillin,13,17,839,mg,twice daily,3356,Monitor liver function,clinical_reference
+Paracetamol,41,65,785,mg,once daily,3140,Consult doctor if symptoms persist,clinical_reference
+Atorvastatin,3,12,811,mg,twice daily,1622,Avoid alcohol,clinical_reference
+Atorvastatin,3,12,350,mg,every 6 hours,1050,Avoid alcohol,clinical_reference
+Ciprofloxacin,13,17,971,mg,every 6 hours,2913,May cause drowsiness,clinical_reference
+Paracetamol,13,17,747,mg,once daily,2988,Consult doctor if symptoms persist,clinical_reference
+Omeprazole,3,12,110,mg,every 8 hours,330,Monitor liver function,clinical_reference
+Losartan,0,2,250,mg,once daily,1000,Consult doctor if symptoms persist,clinical_reference
+Atorvastatin,3,12,203,mg,twice daily,406,May cause drowsiness,clinical_reference
+Amoxicillin,13,17,267,mg,every 8 hours,534,Monitor liver function,clinical_reference
+Omeprazole,3,12,668,mg,twice daily,1336,Consult doctor if symptoms persist,clinical_reference
+Ciprofloxacin,66,90,614,mg,twice daily,2456,Take on empty stomach,clinical_reference
+Losartan,41,65,590,mg,once daily,1180,May cause drowsiness,clinical_reference
+Amlodipine,41,65,475,mg,twice daily,1425,Take after meals,clinical_reference
+Atorvastatin,13,17,685,mg,every 6 hours,2055,May cause drowsiness,clinical_reference
+Amlodipine,3,12,417,mg,twice daily,1251,Take on empty stomach,clinical_reference
+Paracetamol,0,2,395,mg,twice daily,1185,Monitor liver function,clinical_reference
+Losartan,3,12,953,mg,every 6 hours,1906,May cause drowsiness,clinical_reference
+Amoxicillin,13,17,504,mg,every 6 hours,1512,Consult doctor if symptoms persist,clinical_reference
+Cetirizine,66,90,445,mg,twice daily,890,Take after meals,clinical_reference
+Atorvastatin,41,65,922,mg,once daily,1844,Take after meals,clinical_reference
+Cetirizine,0,2,253,mg,every 6 hours,759,Take on empty stomach,clinical_reference
+Metformin,66,90,707,mg,every 8 hours,2121,Monitor liver function,clinical_reference
+Cetirizine,66,90,72,mg,every 8 hours,144,Monitor liver function,clinical_reference
+Ciprofloxacin,13,17,433,mg,every 6 hours,866,Take on empty stomach,clinical_reference
+Paracetamol,66,90,593,mg,every 6 hours,1779,May cause drowsiness,clinical_reference
+Metformin,13,17,809,mg,once daily,3236,Take on empty stomach,clinical_reference
+Cetirizine,0,2,937,mg,every 8 hours,1874,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,18,40,379,mg,twice daily,758,Avoid alcohol,clinical_reference
+Amlodipine,18,40,151,mg,every 6 hours,302,Avoid alcohol,clinical_reference
+Losartan,0,2,812,mg,every 6 hours,2436,May cause drowsiness,clinical_reference
+Ciprofloxacin,18,40,811,mg,twice daily,1622,Take on empty stomach,clinical_reference
+Atorvastatin,66,90,783,mg,every 6 hours,3132,Take after meals,clinical_reference
+Amoxicillin,0,2,228,mg,once daily,912,Take on empty stomach,clinical_reference
+Ibuprofen,18,40,343,mg,every 6 hours,686,May cause drowsiness,clinical_reference
+Cetirizine,3,12,737,mg,every 6 hours,2211,Consult doctor if symptoms persist,clinical_reference
+Losartan,66,90,92,mg,twice daily,368,Take on empty stomach,clinical_reference
+Metformin,3,12,454,mg,twice daily,1816,Take on empty stomach,clinical_reference
+Cetirizine,13,17,575,mg,every 6 hours,1725,Consult doctor if symptoms persist,clinical_reference
+Metformin,3,12,432,mg,every 6 hours,1728,Avoid alcohol,clinical_reference
+Metformin,13,17,285,mg,once daily,570,May cause drowsiness,clinical_reference
+Ciprofloxacin,3,12,350,mg,twice daily,700,Monitor liver function,clinical_reference
+Cetirizine,41,65,711,mg,every 8 hours,2133,Monitor liver function,clinical_reference
+Cetirizine,66,90,516,mg,every 8 hours,1548,Monitor liver function,clinical_reference
+Amoxicillin,13,17,771,mg,every 8 hours,2313,Take on empty stomach,clinical_reference
+Atorvastatin,13,17,387,mg,twice daily,1548,Consult doctor if symptoms persist,clinical_reference
+Cetirizine,13,17,184,mg,once daily,552,Consult doctor if symptoms persist,clinical_reference
+Metformin,13,17,973,mg,once daily,1946,Monitor liver function,clinical_reference
+Cetirizine,41,65,591,mg,every 6 hours,2364,Take after meals,clinical_reference
+Atorvastatin,66,90,318,mg,once daily,1272,Take after meals,clinical_reference
+Ibuprofen,0,2,865,mg,once daily,1730,Monitor liver function,clinical_reference
+Cetirizine,0,2,767,mg,every 8 hours,1534,Take after meals,clinical_reference
+Omeprazole,0,2,659,mg,twice daily,1977,Avoid alcohol,clinical_reference
+Amlodipine,41,65,99,mg,every 6 hours,396,May cause drowsiness,clinical_reference
+Metformin,13,17,891,mg,every 8 hours,3564,May cause drowsiness,clinical_reference
+Amoxicillin,66,90,517,mg,every 6 hours,1551,Take on empty stomach,clinical_reference
+Ibuprofen,3,12,943,mg,every 8 hours,3772,Take on empty stomach,clinical_reference
+Ciprofloxacin,13,17,750,mg,twice daily,1500,Avoid alcohol,clinical_reference
+Cetirizine,3,12,520,mg,twice daily,1040,Avoid alcohol,clinical_reference
+Omeprazole,13,17,196,mg,once daily,588,Avoid alcohol,clinical_reference
+Metformin,0,2,970,mg,twice daily,3880,Avoid alcohol,clinical_reference
+Ciprofloxacin,66,90,881,mg,twice daily,2643,Take on empty stomach,clinical_reference
+Omeprazole,0,2,240,mg,once daily,960,Avoid alcohol,clinical_reference
+Metformin,3,12,187,mg,every 6 hours,748,May cause drowsiness,clinical_reference
+Ibuprofen,0,2,84,mg,twice daily,168,Monitor liver function,clinical_reference
+Ciprofloxacin,41,65,751,mg,every 8 hours,3004,Take after meals,clinical_reference
+Metformin,0,2,534,mg,every 8 hours,1068,May cause drowsiness,clinical_reference
+Atorvastatin,18,40,417,mg,every 8 hours,1668,Consult doctor if symptoms persist,clinical_reference
+Metformin,13,17,509,mg,every 6 hours,1527,Consult doctor if symptoms persist,clinical_reference
+Paracetamol,66,90,433,mg,twice daily,1299,May cause drowsiness,clinical_reference
+Omeprazole,41,65,82,mg,once daily,328,Take after meals,clinical_reference
+Ciprofloxacin,13,17,410,mg,once daily,1640,Take after meals,clinical_reference
+Paracetamol,66,90,693,mg,every 8 hours,2772,Monitor liver function,clinical_reference
+Cetirizine,3,12,838,mg,twice daily,1676,Take on empty stomach,clinical_reference
+Losartan,18,40,728,mg,once daily,1456,Consult doctor if symptoms persist,clinical_reference
+Losartan,18,40,852,mg,once daily,1704,May cause drowsiness,clinical_reference
+Omeprazole,41,65,667,mg,every 6 hours,2001,Take after meals,clinical_reference
+Amoxicillin,13,17,943,mg,every 6 hours,3772,Consult doctor if symptoms persist,clinical_reference
+Atorvastatin,41,65,288,mg,twice daily,576,Monitor liver function,clinical_reference
+Amlodipine,18,40,652,mg,every 8 hours,1956,May cause drowsiness,clinical_reference
+Paracetamol,13,17,703,mg,every 6 hours,2812,May cause drowsiness,clinical_reference
+Ibuprofen,18,40,574,mg,twice daily,2296,May cause drowsiness,clinical_reference
+Amoxicillin,18,40,499,mg,every 8 hours,1497,Take after meals,clinical_reference
+Ciprofloxacin,18,40,754,mg,twice daily,1508,Avoid alcohol,clinical_reference
+Cetirizine,41,65,689,mg,every 8 hours,2756,Take after meals,clinical_reference
+Metformin,18,40,668,mg,twice daily,2004,Take after meals,clinical_reference
+Losartan,41,65,929,mg,every 6 hours,3716,Take on empty stomach,clinical_reference
+Atorvastatin,3,12,904,mg,once daily,2712,Take on empty stomach,clinical_reference
+Metformin,13,17,124,mg,once daily,372,Avoid alcohol,clinical_reference
+Metformin,0,2,188,mg,every 6 hours,564,Avoid alcohol,clinical_reference
+Omeprazole,66,90,545,mg,every 6 hours,1635,Take after meals,clinical_reference
+Amoxicillin,3,12,557,mg,once daily,1114,May cause drowsiness,clinical_reference
+Paracetamol,0,2,212,mg,twice daily,848,Take after meals,clinical_reference
+Ciprofloxacin,66,90,122,mg,every 6 hours,488,Take on empty stomach,clinical_reference
+Ciprofloxacin,3,12,94,mg,once daily,376,Take on empty stomach,clinical_reference
+Ibuprofen,18,40,639,mg,every 6 hours,1278,Take after meals,clinical_reference
+Ibuprofen,13,17,978,mg,twice daily,1956,Avoid alcohol,clinical_reference
+Losartan,13,17,518,mg,every 8 hours,2072,Take after meals,clinical_reference
+Paracetamol,0,2,831,mg,every 8 hours,2493,Monitor liver function,clinical_reference
+Amoxicillin,66,90,216,mg,twice daily,432,Take on empty stomach,clinical_reference
+Ibuprofen,41,65,307,mg,every 6 hours,614,Avoid alcohol,clinical_reference
+Ciprofloxacin,18,40,259,mg,once daily,1036,Take after meals,clinical_reference
+Atorvastatin,41,65,77,mg,every 8 hours,308,Avoid alcohol,clinical_reference
+Metformin,13,17,284,mg,twice daily,852,Avoid alcohol,clinical_reference
+Cetirizine,18,40,656,mg,every 8 hours,1968,May cause drowsiness,clinical_reference
+Metformin,66,90,746,mg,every 6 hours,2984,Consult doctor if symptoms persist,clinical_reference
+Omeprazole,13,17,183,mg,every 8 hours,549,Take on empty stomach,clinical_reference
+Ciprofloxacin,0,2,140,mg,twice daily,420,May cause drowsiness,clinical_reference
+Amlodipine,41,65,142,mg,twice daily,284,Consult doctor if symptoms persist,clinical_reference
+Omeprazole,13,17,440,mg,every 6 hours,880,Monitor liver function,clinical_reference
+Amlodipine,3,12,283,mg,every 8 hours,566,Take on empty stomach,clinical_reference
+Omeprazole,3,12,267,mg,every 6 hours,801,May cause drowsiness,clinical_reference
+Cetirizine,13,17,191,mg,every 6 hours,573,Take on empty stomach,clinical_reference
+Omeprazole,18,40,301,mg,once daily,1204,Avoid alcohol,clinical_reference
+Paracetamol,3,12,793,mg,twice daily,1586,Avoid alcohol,clinical_reference
+Paracetamol,13,17,865,mg,once daily,1730,May cause drowsiness,clinical_reference
+Paracetamol,66,90,685,mg,every 8 hours,2055,Avoid alcohol,clinical_reference
+Ibuprofen,66,90,94,mg,once daily,188,Take after meals,clinical_reference
+Metformin,3,12,131,mg,every 6 hours,524,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,66,90,423,mg,every 6 hours,1692,Take on empty stomach,clinical_reference
+Metformin,3,12,235,mg,once daily,940,Consult doctor if symptoms persist,clinical_reference
+Metformin,41,65,467,mg,every 6 hours,1868,Avoid alcohol,clinical_reference
+Paracetamol,0,2,749,mg,twice daily,2247,Avoid alcohol,clinical_reference
+Losartan,0,2,420,mg,twice daily,840,May cause drowsiness,clinical_reference
+Amlodipine,13,17,489,mg,every 8 hours,1467,Consult doctor if symptoms persist,clinical_reference
+Amoxicillin,18,40,190,mg,every 8 hours,760,Avoid alcohol,clinical_reference
+Ibuprofen,3,12,775,mg,once daily,1550,Consult doctor if symptoms persist,clinical_reference
+Paracetamol,18,40,139,mg,once daily,417,Monitor liver function,clinical_reference
+Paracetamol,13,17,79,mg,every 8 hours,158,Take on empty stomach,clinical_reference
+Amoxicillin,0,2,958,mg,twice daily,1916,Avoid alcohol,clinical_reference
+Losartan,3,12,884,mg,every 8 hours,2652,Avoid alcohol,clinical_reference
+Paracetamol,13,17,58,mg,twice daily,174,May cause drowsiness,clinical_reference
+Metformin,18,40,272,mg,once daily,1088,May cause drowsiness,clinical_reference
+Metformin,3,12,783,mg,every 8 hours,3132,Consult doctor if symptoms persist,clinical_reference
+Metformin,18,40,696,mg,once daily,1392,Avoid alcohol,clinical_reference
+Ibuprofen,18,40,631,mg,twice daily,1262,Consult doctor if symptoms persist,clinical_reference
+Cetirizine,66,90,926,mg,every 8 hours,1852,Monitor liver function,clinical_reference
+Ciprofloxacin,3,12,548,mg,every 6 hours,1096,May cause drowsiness,clinical_reference
+Amoxicillin,13,17,233,mg,twice daily,699,Take after meals,clinical_reference
+Amlodipine,66,90,380,mg,twice daily,1140,Take on empty stomach,clinical_reference
+Losartan,66,90,821,mg,every 6 hours,2463,May cause drowsiness,clinical_reference
+Ibuprofen,41,65,660,mg,once daily,1980,Avoid alcohol,clinical_reference
+Cetirizine,41,65,240,mg,once daily,960,Avoid alcohol,clinical_reference
+Amoxicillin,41,65,754,mg,every 8 hours,1508,Monitor liver function,clinical_reference
+Omeprazole,0,2,302,mg,once daily,906,May cause drowsiness,clinical_reference
+Ibuprofen,3,12,670,mg,twice daily,2010,Consult doctor if symptoms persist,clinical_reference
+Amoxicillin,13,17,368,mg,every 6 hours,1472,Monitor liver function,clinical_reference
+Amoxicillin,41,65,120,mg,every 6 hours,480,Consult doctor if symptoms persist,clinical_reference
+Cetirizine,66,90,355,mg,every 8 hours,710,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,18,40,746,mg,every 6 hours,1492,May cause drowsiness,clinical_reference
+Ibuprofen,41,65,835,mg,twice daily,3340,Consult doctor if symptoms persist,clinical_reference
+Paracetamol,0,2,154,mg,every 8 hours,462,Monitor liver function,clinical_reference
+Ciprofloxacin,0,2,845,mg,twice daily,2535,Take after meals,clinical_reference
+Losartan,18,40,686,mg,once daily,2744,May cause drowsiness,clinical_reference
+Atorvastatin,41,65,344,mg,every 8 hours,688,May cause drowsiness,clinical_reference
+Paracetamol,66,90,660,mg,every 6 hours,1320,Avoid alcohol,clinical_reference
+Omeprazole,3,12,372,mg,every 8 hours,744,Take on empty stomach,clinical_reference
+Ibuprofen,13,17,295,mg,every 8 hours,1180,Take after meals,clinical_reference
+Amoxicillin,13,17,740,mg,once daily,2220,Take after meals,clinical_reference
+Ibuprofen,18,40,175,mg,once daily,525,Monitor liver function,clinical_reference
+Atorvastatin,0,2,377,mg,once daily,754,Monitor liver function,clinical_reference
+Omeprazole,66,90,604,mg,once daily,2416,Monitor liver function,clinical_reference
+Amlodipine,13,17,311,mg,every 8 hours,622,May cause drowsiness,clinical_reference
+Atorvastatin,0,2,467,mg,once daily,934,May cause drowsiness,clinical_reference
+Paracetamol,3,12,534,mg,once daily,1068,Take after meals,clinical_reference
+Omeprazole,3,12,866,mg,every 8 hours,3464,May cause drowsiness,clinical_reference
+Cetirizine,66,90,710,mg,once daily,1420,May cause drowsiness,clinical_reference
+Ibuprofen,13,17,61,mg,every 8 hours,244,Take on empty stomach,clinical_reference
+Ciprofloxacin,3,12,565,mg,every 8 hours,2260,Take on empty stomach,clinical_reference
+Ibuprofen,0,2,249,mg,once daily,996,Monitor liver function,clinical_reference
+Amoxicillin,3,12,204,mg,twice daily,612,Avoid alcohol,clinical_reference
+Amlodipine,0,2,717,mg,twice daily,2868,May cause drowsiness,clinical_reference
+Atorvastatin,66,90,421,mg,every 8 hours,1684,Take on empty stomach,clinical_reference
+Amoxicillin,66,90,389,mg,every 8 hours,778,Take on empty stomach,clinical_reference
+Ciprofloxacin,66,90,681,mg,every 6 hours,2724,May cause drowsiness,clinical_reference
+Paracetamol,0,2,927,mg,every 8 hours,3708,Monitor liver function,clinical_reference
+Atorvastatin,3,12,90,mg,twice daily,360,Take on empty stomach,clinical_reference
+Atorvastatin,41,65,550,mg,every 6 hours,1100,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,3,12,622,mg,twice daily,1244,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,13,17,803,mg,twice daily,2409,Take after meals,clinical_reference
+Ciprofloxacin,18,40,872,mg,once daily,3488,Take on empty stomach,clinical_reference
+Amlodipine,41,65,225,mg,twice daily,675,Take on empty stomach,clinical_reference
+Metformin,18,40,390,mg,twice daily,1170,Consult doctor if symptoms persist,clinical_reference
+Paracetamol,18,40,868,mg,once daily,2604,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,66,90,915,mg,twice daily,1830,Take after meals,clinical_reference
+Amoxicillin,66,90,595,mg,twice daily,1190,May cause drowsiness,clinical_reference
+Cetirizine,0,2,486,mg,every 8 hours,1944,Avoid alcohol,clinical_reference
+Omeprazole,13,17,540,mg,every 6 hours,2160,Consult doctor if symptoms persist,clinical_reference
+Ciprofloxacin,13,17,860,mg,once daily,1720,May cause drowsiness,clinical_reference
+Omeprazole,18,40,512,mg,every 6 hours,2048,Monitor liver function,clinical_reference
+Atorvastatin,66,90,752,mg,once daily,3008,Take on empty stomach,clinical_reference
+Metformin,13,17,891,mg,twice daily,3564,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,66,90,737,mg,every 6 hours,2948,Consult doctor if symptoms persist,clinical_reference
+Cetirizine,66,90,84,mg,twice daily,168,Consult doctor if symptoms persist,clinical_reference
+Losartan,41,65,719,mg,once daily,2876,May cause drowsiness,clinical_reference
+Losartan,0,2,590,mg,every 6 hours,2360,May cause drowsiness,clinical_reference
+Ciprofloxacin,0,2,652,mg,every 8 hours,1956,Consult doctor if symptoms persist,clinical_reference
+Atorvastatin,41,65,508,mg,every 6 hours,1524,Take on empty stomach,clinical_reference
+Ibuprofen,18,40,398,mg,every 6 hours,796,Monitor liver function,clinical_reference
+Atorvastatin,3,12,918,mg,every 8 hours,1836,Consult doctor if symptoms persist,clinical_reference
+Paracetamol,18,40,982,mg,twice daily,1964,May cause drowsiness,clinical_reference
+Atorvastatin,0,2,693,mg,once daily,2772,Take after meals,clinical_reference
+Cetirizine,18,40,331,mg,every 8 hours,1324,Take on empty stomach,clinical_reference
+Ciprofloxacin,3,12,603,mg,once daily,1206,Take after meals,clinical_reference
+Losartan,18,40,847,mg,twice daily,1694,Take on empty stomach,clinical_reference
+Losartan,13,17,645,mg,every 6 hours,1290,Monitor liver function,clinical_reference
+Amlodipine,0,2,86,mg,twice daily,344,Take on empty stomach,clinical_reference
+Losartan,3,12,737,mg,every 8 hours,2948,Monitor liver function,clinical_reference
+Cetirizine,41,65,725,mg,once daily,2900,Take after meals,clinical_reference
+Metformin,41,65,807,mg,twice daily,2421,Take on empty stomach,clinical_reference
+Omeprazole,3,12,724,mg,once daily,1448,Avoid alcohol,clinical_reference
+Losartan,0,2,882,mg,every 8 hours,3528,Consult doctor if symptoms persist,clinical_reference
+Amlodipine,3,12,271,mg,every 8 hours,542,Take after meals,clinical_reference
+Atorvastatin,41,65,461,mg,once daily,1383,Take on empty stomach,clinical_reference
+Amlodipine,18,40,196,mg,twice daily,392,Consult doctor if symptoms persist,clinical_reference
+Cetirizine,3,12,87,mg,twice daily,348,Take on empty stomach,clinical_reference
+Cetirizine,13,17,586,mg,once daily,1758,May cause drowsiness,clinical_reference
+Atorvastatin,66,90,87,mg,twice daily,174,Consult doctor if symptoms persist,clinical_reference
+Paracetamol,41,65,336,mg,twice daily,1344,Take on empty stomach,clinical_reference
+Amoxicillin,18,40,94,mg,every 6 hours,376,Take on empty stomach,clinical_reference
+Cetirizine,18,40,638,mg,every 6 hours,1276,Consult doctor if symptoms persist,clinical_reference
+Omeprazole,13,17,989,mg,once daily,3956,Take after meals,clinical_reference
+Omeprazole,41,65,597,mg,every 8 hours,1791,May cause drowsiness,clinical_reference
+Cetirizine,18,40,60,mg,once daily,180,Take after meals,clinical_reference
+Paracetamol,0,2,138,mg,every 8 hours,552,Avoid alcohol,clinical_reference
+Ibuprofen,41,65,317,mg,once daily,1268,Take on empty stomach,clinical_reference
+Amlodipine,13,17,652,mg,every 8 hours,1956,Avoid alcohol,clinical_reference
+Losartan,3,12,852,mg,every 8 hours,1704,Take after meals,clinical_reference
+Paracetamol,41,65,556,mg,once daily,2224,Take on empty stomach,clinical_reference
+Amoxicillin,0,2,997,mg,once daily,2991,Take after meals,clinical_reference
+Omeprazole,13,17,944,mg,once daily,1888,Take on empty stomach,clinical_reference
+Metformin,13,17,56,mg,every 8 hours,168,Consult doctor if symptoms persist,clinical_reference
+Cetirizine,13,17,647,mg,every 6 hours,1941,Consult doctor if symptoms persist,clinical_reference
+Amoxicillin,0,2,777,mg,every 6 hours,3108,Monitor liver function,clinical_reference
+Losartan,13,17,767,mg,once daily,2301,Take on empty stomach,clinical_reference
+Amoxicillin,3,12,174,mg,every 6 hours,348,Avoid alcohol,clinical_reference
+Amlodipine,41,65,970,mg,twice daily,2910,Take on empty stomach,clinical_reference
+Amlodipine,41,65,981,mg,twice daily,2943,Avoid alcohol,clinical_reference
+Ciprofloxacin,18,40,427,mg,every 8 hours,854,Take on empty stomach,clinical_reference
+Metformin,41,65,825,mg,every 8 hours,1650,Take after meals,clinical_reference
+Metformin,13,17,365,mg,twice daily,730,Monitor liver function,clinical_reference
+Ibuprofen,3,12,746,mg,twice daily,1492,May cause drowsiness,clinical_reference
+Losartan,0,2,531,mg,twice daily,1062,Consult doctor if symptoms persist,clinical_reference
+Amoxicillin,13,17,330,mg,twice daily,660,Monitor liver function,clinical_reference
+Paracetamol,18,40,171,mg,every 6 hours,513,Avoid alcohol,clinical_reference
+Paracetamol,41,65,707,mg,twice daily,2121,May cause drowsiness,clinical_reference
+Ciprofloxacin,3,12,62,mg,every 6 hours,248,Monitor liver function,clinical_reference
+Omeprazole,0,2,941,mg,every 8 hours,3764,Take after meals,clinical_reference
+Ciprofloxacin,0,2,990,mg,every 8 hours,3960,Take on empty stomach,clinical_reference
+Amoxicillin,66,90,928,mg,twice daily,3712,Take after meals,clinical_reference
+Atorvastatin,0,2,777,mg,once daily,1554,May cause drowsiness,clinical_reference
+Paracetamol,66,90,309,mg,twice daily,1236,Take after meals,clinical_reference
+Atorvastatin,66,90,390,mg,once daily,780,Avoid alcohol,clinical_reference
+Amoxicillin,3,12,768,mg,every 8 hours,1536,Monitor liver function,clinical_reference
+Metformin,3,12,238,mg,once daily,952,Monitor liver function,clinical_reference
+Ciprofloxacin,18,40,857,mg,twice daily,2571,Take after meals,clinical_reference
+Ciprofloxacin,18,40,152,mg,twice daily,304,Monitor liver function,clinical_reference
+Losartan,0,2,928,mg,every 6 hours,1856,Monitor liver function,clinical_reference
+Amlodipine,66,90,544,mg,every 8 hours,1632,Avoid alcohol,clinical_reference
+Paracetamol,3,12,912,mg,twice daily,2736,Take on empty stomach,clinical_reference
+Cetirizine,3,12,308,mg,once daily,1232,Take after meals,clinical_reference
+Amoxicillin,0,2,440,mg,every 8 hours,1320,Monitor liver function,clinical_reference
+Ciprofloxacin,41,65,104,mg,once daily,312,Take after meals,clinical_reference
+Atorvastatin,0,2,612,mg,every 8 hours,1836,Take on empty stomach,clinical_reference
+Cetirizine,18,40,639,mg,once daily,1278,Take on empty stomach,clinical_reference
+Amoxicillin,3,12,157,mg,every 6 hours,471,Take after meals,clinical_reference
+Ibuprofen,3,12,251,mg,every 6 hours,753,May cause drowsiness,clinical_reference
+Amlodipine,0,2,314,mg,every 8 hours,628,Avoid alcohol,clinical_reference
+Ciprofloxacin,41,65,320,mg,twice daily,1280,Monitor liver function,clinical_reference
+Amlodipine,3,12,370,mg,every 6 hours,1110,Monitor liver function,clinical_reference
+Metformin,41,65,384,mg,every 6 hours,1536,Take on empty stomach,clinical_reference
+Amoxicillin,18,40,345,mg,every 8 hours,1380,Avoid alcohol,clinical_reference
+Paracetamol,41,65,366,mg,once daily,1098,May cause drowsiness,clinical_reference
+Metformin,13,17,224,mg,every 8 hours,448,Take on empty stomach,clinical_reference
+Omeprazole,66,90,781,mg,every 8 hours,3124,Take on empty stomach,clinical_reference
+Omeprazole,41,65,756,mg,every 6 hours,1512,Take on empty stomach,clinical_reference
+Cetirizine,0,2,819,mg,twice daily,3276,Take after meals,clinical_reference
+Losartan,3,12,378,mg,once daily,1512,Avoid alcohol,clinical_reference
+Losartan,3,12,614,mg,once daily,1228,Take on empty stomach,clinical_reference
+Metformin,3,12,119,mg,twice daily,238,Monitor liver function,clinical_reference
+Paracetamol,0,2,969,mg,every 6 hours,2907,May cause drowsiness,clinical_reference
+Atorvastatin,66,90,558,mg,every 8 hours,1674,Monitor liver function,clinical_reference
+Ciprofloxacin,0,2,621,mg,every 8 hours,2484,Take after meals,clinical_reference
+Atorvastatin,0,2,542,mg,every 8 hours,1084,May cause drowsiness,clinical_reference
+Amoxicillin,18,40,967,mg,twice daily,3868,Take after meals,clinical_reference
+Amlodipine,0,2,643,mg,every 6 hours,1286,Take after meals,clinical_reference
+Amlodipine,13,17,986,mg,once daily,2958,Consult doctor if symptoms persist,clinical_reference
+Losartan,3,12,99,mg,twice daily,198,May cause drowsiness,clinical_reference
+Losartan,3,12,294,mg,once daily,1176,Avoid alcohol,clinical_reference
+Atorvastatin,13,17,646,mg,once daily,1292,Avoid alcohol,clinical_reference
+Amlodipine,41,65,185,mg,every 6 hours,370,Take after meals,clinical_reference
+Ibuprofen,41,65,958,mg,twice daily,3832,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,66,90,100,mg,every 8 hours,400,May cause drowsiness,clinical_reference
+Cetirizine,13,17,354,mg,every 8 hours,1416,May cause drowsiness,clinical_reference
+Amlodipine,41,65,742,mg,every 8 hours,2226,Monitor liver function,clinical_reference
+Omeprazole,66,90,57,mg,every 6 hours,228,Take after meals,clinical_reference
+Cetirizine,0,2,610,mg,twice daily,1830,Consult doctor if symptoms persist,clinical_reference
+Cetirizine,18,40,512,mg,every 6 hours,2048,Take after meals,clinical_reference
+Amoxicillin,41,65,87,mg,twice daily,174,Monitor liver function,clinical_reference
+Ciprofloxacin,0,2,203,mg,every 8 hours,812,May cause drowsiness,clinical_reference
+Amoxicillin,18,40,499,mg,every 6 hours,1996,Take after meals,clinical_reference
+Amoxicillin,0,2,308,mg,twice daily,1232,Take on empty stomach,clinical_reference
+Omeprazole,66,90,375,mg,twice daily,1500,Monitor liver function,clinical_reference
+Cetirizine,0,2,336,mg,every 6 hours,1008,Take on empty stomach,clinical_reference
+Omeprazole,41,65,353,mg,twice daily,1412,Avoid alcohol,clinical_reference
+Ibuprofen,41,65,718,mg,twice daily,1436,Monitor liver function,clinical_reference
+Omeprazole,0,2,248,mg,twice daily,992,Monitor liver function,clinical_reference
+Atorvastatin,66,90,51,mg,every 6 hours,204,Avoid alcohol,clinical_reference
+Amoxicillin,66,90,375,mg,twice daily,1500,Monitor liver function,clinical_reference
+Cetirizine,13,17,484,mg,twice daily,1936,Take on empty stomach,clinical_reference
+Ciprofloxacin,3,12,825,mg,once daily,2475,Take after meals,clinical_reference
+Amlodipine,13,17,682,mg,every 8 hours,2728,May cause drowsiness,clinical_reference
+Omeprazole,0,2,752,mg,once daily,2256,Take on empty stomach,clinical_reference
+Atorvastatin,41,65,922,mg,once daily,3688,Take on empty stomach,clinical_reference
+Amoxicillin,0,2,922,mg,twice daily,1844,May cause drowsiness,clinical_reference
+Omeprazole,18,40,627,mg,twice daily,1881,Avoid alcohol,clinical_reference
+Paracetamol,66,90,68,mg,every 8 hours,136,Take after meals,clinical_reference
+Omeprazole,66,90,683,mg,every 6 hours,2049,Take on empty stomach,clinical_reference
+Ibuprofen,13,17,884,mg,once daily,2652,Take on empty stomach,clinical_reference
+Metformin,0,2,525,mg,once daily,2100,Consult doctor if symptoms persist,clinical_reference
+Losartan,0,2,304,mg,every 6 hours,608,Take after meals,clinical_reference
+Amlodipine,0,2,475,mg,twice daily,950,Consult doctor if symptoms persist,clinical_reference
+Amlodipine,3,12,551,mg,every 6 hours,1102,Monitor liver function,clinical_reference
+Cetirizine,18,40,365,mg,twice daily,1460,Avoid alcohol,clinical_reference
+Atorvastatin,41,65,646,mg,every 8 hours,2584,Take on empty stomach,clinical_reference
+Amlodipine,3,12,322,mg,once daily,966,Take after meals,clinical_reference
+Paracetamol,13,17,622,mg,twice daily,2488,Monitor liver function,clinical_reference
+Paracetamol,18,40,483,mg,twice daily,966,Take on empty stomach,clinical_reference
+Atorvastatin,41,65,372,mg,twice daily,1488,Take on empty stomach,clinical_reference
+Cetirizine,41,65,443,mg,every 6 hours,886,May cause drowsiness,clinical_reference
+Ibuprofen,13,17,372,mg,once daily,744,Take on empty stomach,clinical_reference
+Losartan,0,2,762,mg,every 6 hours,1524,May cause drowsiness,clinical_reference
+Cetirizine,18,40,518,mg,every 8 hours,2072,Take on empty stomach,clinical_reference
+Paracetamol,13,17,341,mg,every 6 hours,1364,May cause drowsiness,clinical_reference
+Losartan,18,40,644,mg,every 8 hours,1288,Consult doctor if symptoms persist,clinical_reference
+Losartan,18,40,117,mg,every 6 hours,351,Take on empty stomach,clinical_reference
+Ibuprofen,13,17,221,mg,once daily,663,Avoid alcohol,clinical_reference
+Atorvastatin,66,90,874,mg,every 6 hours,2622,Avoid alcohol,clinical_reference
+Atorvastatin,41,65,377,mg,every 6 hours,1131,May cause drowsiness,clinical_reference
+Losartan,0,2,102,mg,every 6 hours,306,Take after meals,clinical_reference
+Amlodipine,41,65,54,mg,every 8 hours,216,May cause drowsiness,clinical_reference
+Amoxicillin,13,17,962,mg,every 8 hours,1924,May cause drowsiness,clinical_reference
+Ciprofloxacin,18,40,654,mg,every 8 hours,2616,May cause drowsiness,clinical_reference
+Ibuprofen,18,40,86,mg,every 8 hours,258,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,41,65,161,mg,twice daily,483,May cause drowsiness,clinical_reference
+Amlodipine,13,17,884,mg,twice daily,2652,Consult doctor if symptoms persist,clinical_reference
+Amoxicillin,0,2,117,mg,twice daily,351,Take after meals,clinical_reference
+Paracetamol,41,65,809,mg,every 8 hours,3236,Monitor liver function,clinical_reference
+Amoxicillin,0,2,442,mg,twice daily,884,Avoid alcohol,clinical_reference
+Losartan,0,2,442,mg,every 6 hours,884,Monitor liver function,clinical_reference
+Ibuprofen,18,40,528,mg,once daily,1056,Monitor liver function,clinical_reference
+Ibuprofen,66,90,300,mg,every 8 hours,1200,May cause drowsiness,clinical_reference
+Metformin,0,2,526,mg,every 8 hours,1578,Take on empty stomach,clinical_reference
+Ciprofloxacin,13,17,429,mg,every 6 hours,1716,Monitor liver function,clinical_reference
+Cetirizine,0,2,120,mg,once daily,480,May cause drowsiness,clinical_reference
+Cetirizine,66,90,77,mg,once daily,308,Take after meals,clinical_reference
+Metformin,13,17,945,mg,every 8 hours,3780,May cause drowsiness,clinical_reference
+Amoxicillin,0,2,114,mg,once daily,228,Take on empty stomach,clinical_reference
+Omeprazole,0,2,555,mg,every 8 hours,1110,Avoid alcohol,clinical_reference
+Ibuprofen,66,90,168,mg,every 8 hours,504,May cause drowsiness,clinical_reference
+Losartan,13,17,725,mg,twice daily,1450,Take after meals,clinical_reference
+Ibuprofen,66,90,716,mg,every 6 hours,2148,Take on empty stomach,clinical_reference
+Amlodipine,3,12,824,mg,every 8 hours,1648,Consult doctor if symptoms persist,clinical_reference
+Atorvastatin,66,90,734,mg,every 8 hours,2202,Take after meals,clinical_reference
+Ibuprofen,66,90,757,mg,every 8 hours,2271,Monitor liver function,clinical_reference
+Atorvastatin,13,17,308,mg,every 6 hours,924,Take on empty stomach,clinical_reference
+Omeprazole,3,12,603,mg,twice daily,2412,Take after meals,clinical_reference
+Ibuprofen,3,12,783,mg,once daily,1566,Avoid alcohol,clinical_reference
+Atorvastatin,13,17,618,mg,every 8 hours,1854,Avoid alcohol,clinical_reference
+Ciprofloxacin,18,40,138,mg,once daily,276,May cause drowsiness,clinical_reference
+Omeprazole,13,17,345,mg,once daily,1380,Take after meals,clinical_reference
+Ibuprofen,18,40,701,mg,once daily,1402,Take on empty stomach,clinical_reference
+Atorvastatin,13,17,834,mg,twice daily,1668,Monitor liver function,clinical_reference
+Ibuprofen,13,17,443,mg,every 8 hours,1329,Take on empty stomach,clinical_reference
+Cetirizine,18,40,783,mg,every 6 hours,2349,Avoid alcohol,clinical_reference
+Omeprazole,66,90,707,mg,every 6 hours,1414,Take after meals,clinical_reference
+Ibuprofen,66,90,950,mg,every 8 hours,2850,Monitor liver function,clinical_reference
+Ibuprofen,41,65,728,mg,every 8 hours,1456,Take after meals,clinical_reference
+Ibuprofen,13,17,173,mg,twice daily,519,Consult doctor if symptoms persist,clinical_reference
+Omeprazole,13,17,673,mg,once daily,2019,Take after meals,clinical_reference
+Losartan,3,12,893,mg,every 6 hours,1786,Consult doctor if symptoms persist,clinical_reference
+Ciprofloxacin,41,65,663,mg,once daily,1326,Take after meals,clinical_reference
+Ciprofloxacin,18,40,497,mg,every 8 hours,1491,May cause drowsiness,clinical_reference
+Ciprofloxacin,13,17,866,mg,every 8 hours,2598,Take after meals,clinical_reference
+Amoxicillin,66,90,855,mg,every 8 hours,3420,Take after meals,clinical_reference
+Atorvastatin,3,12,719,mg,twice daily,2157,May cause drowsiness,clinical_reference
+Losartan,18,40,995,mg,every 8 hours,1990,Consult doctor if symptoms persist,clinical_reference
+Amlodipine,3,12,525,mg,once daily,1575,Take on empty stomach,clinical_reference
+Cetirizine,66,90,440,mg,every 8 hours,1760,Monitor liver function,clinical_reference
+Losartan,18,40,828,mg,twice daily,1656,Take after meals,clinical_reference
+Paracetamol,3,12,190,mg,every 8 hours,570,Avoid alcohol,clinical_reference
+Losartan,13,17,167,mg,twice daily,501,May cause drowsiness,clinical_reference
+Losartan,3,12,93,mg,once daily,186,Monitor liver function,clinical_reference
+Cetirizine,13,17,711,mg,twice daily,2844,May cause drowsiness,clinical_reference
+Paracetamol,3,12,456,mg,once daily,912,Take after meals,clinical_reference
+Losartan,13,17,388,mg,every 6 hours,1164,May cause drowsiness,clinical_reference
+Metformin,18,40,105,mg,every 8 hours,315,Avoid alcohol,clinical_reference
+Cetirizine,0,2,475,mg,once daily,950,Take on empty stomach,clinical_reference
+Cetirizine,66,90,962,mg,twice daily,2886,Monitor liver function,clinical_reference
+Cetirizine,3,12,216,mg,once daily,864,Avoid alcohol,clinical_reference
+Metformin,18,40,584,mg,every 6 hours,1168,May cause drowsiness,clinical_reference
+Amoxicillin,66,90,199,mg,twice daily,796,May cause drowsiness,clinical_reference
+Ibuprofen,3,12,733,mg,once daily,2932,Avoid alcohol,clinical_reference
+Amoxicillin,3,12,565,mg,every 8 hours,1130,Take after meals,clinical_reference
+Amlodipine,41,65,353,mg,every 8 hours,1059,Avoid alcohol,clinical_reference
+Ciprofloxacin,13,17,487,mg,every 8 hours,1948,May cause drowsiness,clinical_reference
+Ibuprofen,3,12,665,mg,every 8 hours,1995,Take on empty stomach,clinical_reference
+Amoxicillin,18,40,156,mg,every 6 hours,468,Take after meals,clinical_reference
+Cetirizine,13,17,790,mg,every 8 hours,2370,Consult doctor if symptoms persist,clinical_reference
+Metformin,66,90,361,mg,every 8 hours,722,Consult doctor if symptoms persist,clinical_reference
+Ciprofloxacin,41,65,576,mg,twice daily,1152,May cause drowsiness,clinical_reference
+Ciprofloxacin,18,40,528,mg,once daily,1056,Take on empty stomach,clinical_reference
+Ciprofloxacin,66,90,629,mg,twice daily,2516,Take after meals,clinical_reference
+Losartan,3,12,782,mg,every 6 hours,2346,Avoid alcohol,clinical_reference
+Paracetamol,41,65,903,mg,once daily,1806,Monitor liver function,clinical_reference
+Atorvastatin,66,90,335,mg,every 6 hours,1005,May cause drowsiness,clinical_reference
+Omeprazole,0,2,151,mg,twice daily,453,Take on empty stomach,clinical_reference
+Paracetamol,3,12,483,mg,once daily,1449,May cause drowsiness,clinical_reference
+Cetirizine,0,2,166,mg,once daily,664,Take on empty stomach,clinical_reference
+Ciprofloxacin,18,40,284,mg,every 8 hours,1136,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,3,12,969,mg,once daily,1938,Consult doctor if symptoms persist,clinical_reference
+Amlodipine,66,90,957,mg,twice daily,1914,Consult doctor if symptoms persist,clinical_reference
+Omeprazole,41,65,891,mg,once daily,2673,Avoid alcohol,clinical_reference
+Amlodipine,66,90,482,mg,twice daily,1928,Monitor liver function,clinical_reference
+Cetirizine,66,90,957,mg,twice daily,1914,Consult doctor if symptoms persist,clinical_reference
+Ibuprofen,18,40,114,mg,twice daily,228,Avoid alcohol,clinical_reference
+Amoxicillin,13,17,761,mg,every 6 hours,3044,Monitor liver function,clinical_reference
+Amlodipine,13,17,233,mg,twice daily,699,Take after meals,clinical_reference
+Amlodipine,0,2,727,mg,twice daily,2908,Monitor liver function,clinical_reference
+Cetirizine,41,65,692,mg,once daily,2768,Avoid alcohol,clinical_reference
+Ciprofloxacin,13,17,686,mg,every 6 hours,1372,Take on empty stomach,clinical_reference
+Amoxicillin,18,40,92,mg,every 8 hours,184,Take after meals,clinical_reference
+Omeprazole,18,40,448,mg,twice daily,1344,Consult doctor if symptoms persist,clinical_reference
+Losartan,41,65,844,mg,every 8 hours,1688,Avoid alcohol,clinical_reference
+Ibuprofen,3,12,740,mg,every 6 hours,2960,Consult doctor if symptoms persist,clinical_reference
+Atorvastatin,13,17,635,mg,every 8 hours,2540,Monitor liver function,clinical_reference
+Ciprofloxacin,18,40,226,mg,every 6 hours,678,Monitor liver function,clinical_reference
+Losartan,66,90,629,mg,twice daily,2516,Take after meals,clinical_reference
+Metformin,3,12,266,mg,twice daily,1064,Monitor liver function,clinical_reference
+Losartan,66,90,764,mg,once daily,2292,Take on empty stomach,clinical_reference
+Losartan,0,2,724,mg,every 6 hours,2172,May cause drowsiness,clinical_reference
+Paracetamol,18,40,933,mg,once daily,3732,May cause drowsiness,clinical_reference
+Amlodipine,3,12,490,mg,once daily,1470,Take on empty stomach,clinical_reference
+Amoxicillin,13,17,866,mg,twice daily,1732,May cause drowsiness,clinical_reference
+Losartan,66,90,335,mg,once daily,1340,Consult doctor if symptoms persist,clinical_reference
+Losartan,66,90,56,mg,every 6 hours,224,Take after meals,clinical_reference
+Paracetamol,41,65,889,mg,twice daily,1778,Monitor liver function,clinical_reference
+Cetirizine,66,90,284,mg,twice daily,568,Take on empty stomach,clinical_reference
+Atorvastatin,18,40,318,mg,every 6 hours,636,Take on empty stomach,clinical_reference
+Ciprofloxacin,0,2,583,mg,twice daily,1749,Take after meals,clinical_reference
+Amoxicillin,18,40,170,mg,every 6 hours,340,Take after meals,clinical_reference
+Ibuprofen,0,2,325,mg,once daily,975,May cause drowsiness,clinical_reference
+Ibuprofen,13,17,620,mg,once daily,1860,Take on empty stomach,clinical_reference
+Cetirizine,41,65,502,mg,every 8 hours,2008,Take after meals,clinical_reference
+Amoxicillin,3,12,604,mg,every 6 hours,1208,Take on empty stomach,clinical_reference
+Paracetamol,66,90,753,mg,every 8 hours,3012,Take on empty stomach,clinical_reference

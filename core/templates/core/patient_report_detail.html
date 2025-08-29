@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prescription Analysis</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen font-sans">
+
+  <header class="bg-blue-600 text-white p-4 shadow">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-xl font-bold">Prescription Analysis</h1>
+      <a href="{% url 'patient_dashboard' %}" class="bg-gray-200 text-gray-700 px-3 py-1 rounded hover:bg-gray-300">Back</a>
+    </div>
+  </header>
+
+  <main class="container mx-auto py-6 px-4 space-y-6">
+
+    <!-- Prescription Drugs -->
+    <div class="bg-white p-4 rounded-2xl shadow">
+      <h2 class="font-semibold mb-2">Drugs in Prescription</h2>
+      <ul class="list-disc ml-5">
+        {% for item in prescription.items.all %}
+        <li>{{ item.drug_name }}{% if item.dosage %} — {{ item.dosage }}{% endif %}{% if item.frequency %} • {{ item.frequency }}{% endif %}{% if item.duration %} • {{ item.duration }}{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    {% if report %}
+    <!-- Drug Interactions -->
+    <div class="bg-white p-4 rounded-2xl shadow">
+      <h2 class="font-semibold mb-2">Drug Interactions</h2>
+      {% if report.interactions %}
+        {% for it in report.interactions %}
+        <div class="border rounded-xl p-3 mb-2">
+          <div class="flex justify-between">
+            <div>{{ it.drug_a }} × {{ it.drug_b }}</div>
+            <span class="text-xs px-2 py-1 rounded-lg
+              {% if it.severity|lower == 'high' %}bg-red-100 text-red-700
+              {% elif it.severity|lower == 'moderate' %}bg-amber-100 text-amber-700
+              {% else %}bg-green-100 text-green-700{% endif %}">
+              {{ it.severity }}
+            </span>
+          </div>
+        </div>
+        {% endfor %}
+      {% else %}
+        <div class="text-green-700">No harmful interactions detected.</div>
+      {% endif %}
+    </div>
+
+    <!-- Dosage Recommendations -->
+    <div class="bg-white p-4 rounded-2xl shadow">
+      <h2 class="font-semibold mb-2">Dosage Recommendations</h2>
+      {% for d in report.dosage_issues %}
+      <div class="border rounded-xl p-3 mb-2">
+        <div class="font-medium">{{ d.drug }}</div>
+        {% if d.issue %}
+        <div class="text-red-700">{{ d.issue }}</div>
+        {% else %}
+        <div>{{ d.suggested.recommended_dose }} • {{ d.suggested.frequency }} (Max: {{ d.suggested.max_daily_dose }})</div>
+        {% endif %}
+      </div>
+      {% endfor %}
+    </div>
+
+    <!-- Alternative Medicines -->
+    <div class="bg-white p-4 rounded-2xl shadow">
+      <h2 class="font-semibold mb-2">Alternative Medicines</h2>
+      {% for a in report.alternatives %}
+      <div class="border rounded-xl p-3 mb-2">
+        <div class="font-medium">{{ a.drug }}</div>
+        <ul class="list-disc ml-5">
+          {% for alt in a.alternatives %}
+          <li>{{ alt.alternative }}{% if alt.reason %} — {{ alt.reason }}{% endif %}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+  </main>
+
+</body>
+</html>

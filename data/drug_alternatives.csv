@@ -1,0 +1,511 @@
+drug_name,alternative_name,reason,therapeutic_class,comment,source
+Paracetamol,Ibuprofen,Fever management,Analgesic/Antipyretic,Use if liver disease present,DrugBank
+Ibuprofen,Naproxen,Longer duration of action,NSAID,May cause GI upset,Medscape
+Aspirin,Clopidogrel,Platelet inhibition,Antiplatelet,Use in aspirin allergy,FDA
+Amoxicillin,Cephalexin,Penicillin allergy,Antibiotic,Check cross-sensitivity,PubMed
+Azithromycin,Clarithromycin,Alternative macrolide,Antibiotic,Check QT prolongation risk,WHO
+Ciprofloxacin,Levofloxacin,Broader coverage,Fluoroquinolone,Use with caution in elderly,DrugBank
+Metformin,Glipizide,Alternative diabetes therapy,Antidiabetic,May cause hypoglycemia,FDA
+Atorvastatin,Rosuvastatin,Stronger LDL reduction,Statin,Adjust dose in renal disease,Medline
+Omeprazole,Pantoprazole,Similar efficacy,PPI,Preferred in long-term use,Medscape
+Lisinopril,Losartan,ACE inhibitor intolerance,Antihypertensive,Preferred in cough patients,PubMed
+Paracetamol,Acetaminophen,Same active ingredient,Analgesic,Commonly used for mild pain and fever,FDA
+Ibuprofen,Naproxen,Alternative NSAID,Anti-inflammatory,Used for pain and inflammation; longer half-life for naproxen,WHO
+Atorvastatin,Simvastatin,Cost-effective alternative,Statin,Used to lower cholesterol; simvastatin slightly weaker,FDA
+Amoxicillin,Azithromycin,Alternative antibiotic,Antibiotic,Chosen when patient has penicillin allergy,PubMed
+Omeprazole,Pantoprazole,Same class substitution,Proton Pump Inhibitor,Used for acid reflux and GERD,FDA
+Metformin,Glipizide,Alternative for diabetes,Antidiabetic,Glipizide used if metformin intolerance,WHO
+Losartan,Valsartan,Same class ARB,Antihypertensive,Both used in high blood pressure management,FDA
+Sertraline,Fluoxetine,Alternative SSRI,Antidepressant,Fluoxetine often used in younger patients,PubMed
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antibiotic,Levofloxacin covers more gram-positive bacteria,FDA
+Amlodipine,Nifedipine,Same class substitution,Calcium Channel Blocker,Used in hypertension and angina,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Sertraline,Fluoxetine,Alternative SSRI,Antidepressant,Fluoxetine often used in younger patients,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Analgesic,Levofloxacin covers more gram-positive bacteria,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,PubMed
+Paracetamol,Acetaminophen,Same mechanism of action,Anti-inflammatory,Commonly used for mild pain and fever,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,PubMed
+Paracetamol,Acetaminophen,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,PubMed
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Anti-inflammatory,Levofloxacin covers more gram-positive bacteria,FDA
+Sertraline,Fluoxetine,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine,Nifedipine,Same class substitution,Antidiabetic,Used in hypertension and angina,FDA
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antibiotic,Levofloxacin covers more gram-positive bacteria,FDA
+Amoxicillin,Azithromycin,Same mechanism of action,Anti-inflammatory,Chosen when patient has penicillin allergy,FDA
+Sertraline,Fluoxetine,Alternative SSRI,Analgesic,Alternative commonly prescribed in clinical practice,Custom
+Paracetamol,Acetaminophen,Same active ingredient,Antihypertensive,Commonly used for mild pain and fever,FDA
+Omeprazole,Pantoprazole,Same mechanism of action,Antidepressant,Used for acid reflux and GERD,FDA
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antidepressant,Levofloxacin covers more gram-positive bacteria,PubMed
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,Custom
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antiviral,Levofloxacin covers more gram-positive bacteria,PubMed
+Metformin,Glipizide,Alternative for diabetes,Analgesic,Glipizide used if metformin intolerance,WHO
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,FDA
+Metformin,Glipizide_25,Alternative for diabetes,Antipsychotic,Glipizide used if metformin intolerance,Custom
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,Custom
+Paracetamol,Acetaminophen,Same active ingredient,Analgesic,Alternative commonly prescribed in clinical practice,FDA
+Ibuprofen,Naproxen,Alternative NSAID,Antiviral,Used for pain and inflammation; longer half-life for naproxen,PubMed
+Ibuprofen,Naproxen,Same mechanism of action,Antiviral,Used for pain and inflammation; longer half-life for naproxen,Custom
+Paracetamol,Acetaminophen,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,WHO
+Sertraline,Fluoxetine,Alternative SSRI,Anti-inflammatory,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antiviral,Levofloxacin covers more gram-positive bacteria,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,Custom
+Amoxicillin,Azithromycin,Same mechanism of action,Antiviral,Chosen when patient has penicillin allergy,PubMed
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Analgesic,Levofloxacin covers more gram-positive bacteria,FDA
+Metformin_40,Glipizide,Alternative for diabetes,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Amoxicillin,Azithromycin,Alternative antibiotic,Statin,Chosen when patient has penicillin allergy,Custom
+Sertraline,Fluoxetine,Same mechanism of action,Statin,Fluoxetine often used in younger patients,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Paracetamol,Acetaminophen,Same mechanism of action,Antipsychotic,Commonly used for mild pain and fever,FDA
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,Custom
+Sertraline,Fluoxetine,Alternative SSRI,Antibiotic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,PubMed
+Paracetamol,Acetaminophen_50,Same active ingredient,Antidiabetic,Commonly used for mild pain and fever,Custom
+Amlodipine,Nifedipine,Same mechanism of action,Analgesic,Used in hypertension and angina,Custom
+Amoxicillin,Azithromycin,Alternative antibiotic,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,FDA
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Statin,Levofloxacin covers more gram-positive bacteria,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,PubMed
+Amoxicillin,Azithromycin,Alternative antibiotic,Antihypertensive,Chosen when patient has penicillin allergy,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Alternative SSRI,Statin,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline_60,Fluoxetine,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,Custom
+Metformin_40,Glipizide,Alternative for diabetes,Antidiabetic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,FDA
+Atorvastatin,Simvastatin,Same mechanism of action,Anti-inflammatory,Used to lower cholesterol; simvastatin slightly weaker,FDA
+Amoxicillin,Azithromycin,Alternative antibiotic,Analgesic,Alternative commonly prescribed in clinical practice,Custom
+Amoxicillin,Azithromycin,Alternative antibiotic,Analgesic,Chosen when patient has penicillin allergy,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Antihypertensive,Fluoxetine often used in younger patients,WHO
+Amoxicillin,Azithromycin,Alternative antibiotic,Statin,Chosen when patient has penicillin allergy,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,FDA
+Sertraline,Fluoxetine,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antihypertensive,Levofloxacin covers more gram-positive bacteria,FDA
+Amlodipine,Nifedipine,Same class substitution,Proton Pump Inhibitor,Used in hypertension and angina,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0_20,Nifedipine_0_75,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,Custom
+Metformin,Glipizide_25,Alternative for diabetes,Analgesic,Glipizide used if metformin intolerance,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine,Nifedipine,Same class substitution,Proton Pump Inhibitor,Used in hypertension and angina,Custom
+Amlodipine_0_80,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,FDA
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Anti-inflammatory,Levofloxacin covers more gram-positive bacteria,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,Custom
+Amoxicillin,Azithromycin,Alternative antibiotic,Antidiabetic,Chosen when patient has penicillin allergy,PubMed
+Sertraline,Fluoxetine,Alternative SSRI,Antidepressant,Fluoxetine often used in younger patients,Custom
+Amlodipine,Nifedipine,Same mechanism of action,Antiviral,Used in hypertension and angina,WHO
+Sertraline_60,Fluoxetine,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,FDA
+Amoxicillin,Azithromycin,Same mechanism of action,Anti-inflammatory,Chosen when patient has penicillin allergy,PubMed
+Amoxicillin,Azithromycin,Same mechanism of action,Anti-inflammatory,Chosen when patient has penicillin allergy,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,Custom
+Paracetamol,Acetaminophen,Same mechanism of action,Analgesic,Commonly used for mild pain and fever,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,FDA
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antidiabetic,Levofloxacin covers more gram-positive bacteria,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antidiabetic,Levofloxacin covers more gram-positive bacteria,WHO
+Metformin,Glipizide_25,Alternative for diabetes,Analgesic,Glipizide used if metformin intolerance,FDA
+Metformin,Glipizide,Same mechanism of action,Anti-inflammatory,Glipizide used if metformin intolerance,Custom
+Amlodipine_0_100,Nifedipine_0_100,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,Custom
+Metformin_40,Glipizide,Alternative for diabetes,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Amoxicillin,Azithromycin,Same mechanism of action,Antibiotic,Chosen when patient has penicillin allergy,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine,Nifedipine,Same mechanism of action,Statin,Used in hypertension and angina,Custom
+Amoxicillin,Azithromycin,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,Custom
+Paracetamol,Acetaminophen,Same mechanism of action,Antiviral,Commonly used for mild pain and fever,WHO
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,FDA
+Sertraline,Fluoxetine,Same mechanism of action,Proton Pump Inhibitor,Fluoxetine often used in younger patients,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,PubMed
+Amoxicillin,Azithromycin,Same mechanism of action,Statin,Chosen when patient has penicillin allergy,FDA
+Amlodipine_0_20,Nifedipine_0_75,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0_100,Nifedipine_0_100,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0_100,Nifedipine_0_100,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,WHO
+Sertraline,Fluoxetine,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,Custom
+Amoxicillin_120,Azithromycin,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,Custom
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antipsychotic,Levofloxacin covers more gram-positive bacteria,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,Custom
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0_125,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Atorvastatin,Simvastatin,Same mechanism of action,Antihypertensive,Used to lower cholesterol; simvastatin slightly weaker,Custom
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Proton Pump Inhibitor,Levofloxacin covers more gram-positive bacteria,WHO
+Sertraline_60,Fluoxetine,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,FDA
+Losartan,Valsartan,Same mechanism of action,Anti-inflammatory,Both used in high blood pressure management,PubMed
+Amlodipine_0,Nifedipine_0_125,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,FDA
+Amoxicillin,Azithromycin,Alternative antibiotic,Analgesic,Chosen when patient has penicillin allergy,PubMed
+Amoxicillin,Azithromycin,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Statin,Levofloxacin covers more gram-positive bacteria,FDA
+Atorvastatin,Simvastatin,Same mechanism of action,Antidiabetic,Used to lower cholesterol; simvastatin slightly weaker,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,FDA
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0_125,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,Custom
+Sertraline,Fluoxetine,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,PubMed
+Amoxicillin,Azithromycin,Same mechanism of action,Antipsychotic,Chosen when patient has penicillin allergy,Custom
+Metformin_140,Glipizide,Alternative for diabetes,Antidepressant,Alternative commonly prescribed in clinical practice,Custom
+Sertraline_60,Fluoxetine,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Anti-inflammatory,Levofloxacin covers more gram-positive bacteria,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,FDA
+Paracetamol,Acetaminophen,Same active ingredient,Antidepressant,Commonly used for mild pain and fever,WHO
+Amoxicillin,Azithromycin,Same mechanism of action,Anti-inflammatory,Chosen when patient has penicillin allergy,Custom
+Metformin,Glipizide,Same mechanism of action,Antipsychotic,Glipizide used if metformin intolerance,Custom
+Paracetamol,Acetaminophen,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,WHO
+Amoxicillin,Azithromycin,Alternative antibiotic,Antidiabetic,Chosen when patient has penicillin allergy,FDA
+Atorvastatin,Simvastatin_150,Same mechanism of action,Statin,Used to lower cholesterol; simvastatin slightly weaker,WHO
+Sertraline,Fluoxetine,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,FDA
+Sertraline,Fluoxetine,Alternative SSRI,Statin,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline_60,Fluoxetine,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine,Nifedipine,Same class substitution,Antibiotic,Used in hypertension and angina,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,Custom
+Metformin,Glipizide,Same mechanism of action,Anti-inflammatory,Glipizide used if metformin intolerance,WHO
+Amoxicillin_160,Azithromycin,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,Custom
+Amoxicillin,Azithromycin,Alternative antibiotic,Antiviral,Chosen when patient has penicillin allergy,FDA
+Amlodipine_0,Nifedipine_0_125,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,FDA
+Amoxicillin,Azithromycin,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,Custom
+Paracetamol,Acetaminophen,Same mechanism of action,Anti-inflammatory,Commonly used for mild pain and fever,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,WHO
+Atorvastatin,Simvastatin,Same mechanism of action,Antidiabetic,Used to lower cholesterol; simvastatin slightly weaker,PubMed
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Sertraline,Fluoxetine,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Analgesic,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,WHO
+Amoxicillin,Azithromycin_175,Alternative antibiotic,Antibiotic,Chosen when patient has penicillin allergy,Custom
+Metformin,Glipizide,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,FDA
+Metformin,Glipizide,Same mechanism of action,Proton Pump Inhibitor,Glipizide used if metformin intolerance,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,PubMed
+Paracetamol,Acetaminophen,Same active ingredient,Antiviral,Commonly used for mild pain and fever,FDA
+Amoxicillin_180,Azithromycin,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,WHO
+Sertraline,Fluoxetine,Same mechanism of action,Antidiabetic,Fluoxetine often used in younger patients,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,WHO
+Paracetamol,Acetaminophen,Same mechanism of action,Proton Pump Inhibitor,Commonly used for mild pain and fever,WHO
+Paracetamol,Acetaminophen,Same mechanism of action,Antipsychotic,Commonly used for mild pain and fever,FDA
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,FDA
+Atorvastatin,Simvastatin,Cost-effective alternative,Antihypertensive,Used to lower cholesterol; simvastatin slightly weaker,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,FDA
+Metformin,Glipizide,Alternative for diabetes,Analgesic,Glipizide used if metformin intolerance,FDA
+Sertraline_60,Fluoxetine,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,Custom
+Paracetamol,Acetaminophen,Same mechanism of action,Antidepressant,Commonly used for mild pain and fever,WHO
+Amoxicillin,Azithromycin,Alternative antibiotic,Statin,Alternative commonly prescribed in clinical practice,Custom
+Metformin,Glipizide,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,FDA
+Amoxicillin,Azithromycin,Same mechanism of action,Antiviral,Chosen when patient has penicillin allergy,Custom
+Sertraline_200,Fluoxetine_200,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,WHO
+Paracetamol,Acetaminophen_50,Same active ingredient,Analgesic,Commonly used for mild pain and fever,PubMed
+Paracetamol,Acetaminophen,Same mechanism of action,Anti-inflammatory,Commonly used for mild pain and fever,Custom
+Sertraline_60,Fluoxetine,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine,Nifedipine,Same mechanism of action,Antidepressant,Used in hypertension and angina,WHO
+Amoxicillin,Azithromycin,Same mechanism of action,Antihypertensive,Chosen when patient has penicillin allergy,Custom
+Sertraline,Fluoxetine,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,FDA
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antibiotic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,PubMed
+Paracetamol,Acetaminophen_50,Same mechanism of action,Anti-inflammatory,Commonly used for mild pain and fever,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,Custom
+Amoxicillin,Azithromycin,Same mechanism of action,Antiviral,Chosen when patient has penicillin allergy,Custom
+Amoxicillin,Azithromycin,Alternative antibiotic,Antipsychotic,Alternative commonly prescribed in clinical practice,Custom
+Amoxicillin,Azithromycin,Same mechanism of action,Antidepressant,Chosen when patient has penicillin allergy,PubMed
+Amlodipine_0_220,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,PubMed
+Amoxicillin,Azithromycin,Alternative antibiotic,Antibiotic,Chosen when patient has penicillin allergy,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Statin,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0_225,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,Custom
+Sertraline,Fluoxetine,Alternative SSRI,Antidiabetic,Alternative commonly prescribed in clinical practice,WHO
+Sertraline,Fluoxetine,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,Custom
+Metformin,Glipizide,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,FDA
+Sertraline,Fluoxetine,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,WHO
+Paracetamol,Acetaminophen,Same mechanism of action,Antihypertensive,Commonly used for mild pain and fever,PubMed
+Amoxicillin,Azithromycin,Same mechanism of action,Antidepressant,Chosen when patient has penicillin allergy,FDA
+Sertraline,Fluoxetine,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,FDA
+Paracetamol,Acetaminophen_50,Same active ingredient,Analgesic,Commonly used for mild pain and fever,PubMed
+Sertraline_60,Fluoxetine,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Alternative SSRI,Anti-inflammatory,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,WHO
+Amoxicillin,Azithromycin,Alternative antibiotic,Antipsychotic,Chosen when patient has penicillin allergy,WHO
+Sertraline_200,Fluoxetine_200,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,WHO
+Metformin_40_240,Glipizide,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0_100,Nifedipine_0_100,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0_125,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,WHO
+Amoxicillin,Azithromycin,Same mechanism of action,Antidiabetic,Chosen when patient has penicillin allergy,WHO
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Analgesic,Alternative commonly prescribed in clinical practice,Custom
+Paracetamol,Acetaminophen,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0_20,Nifedipine_0_250,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,FDA
+Paracetamol,Acetaminophen,Same mechanism of action,Antiviral,Commonly used for mild pain and fever,Custom
+Sertraline,Fluoxetine,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,FDA
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,PubMed
+Metformin,Glipizide,Same mechanism of action,Antidiabetic,Glipizide used if metformin intolerance,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,FDA
+Amoxicillin,Azithromycin,Alternative antibiotic,Antibiotic,Chosen when patient has penicillin allergy,Custom
+Sertraline_60,Fluoxetine,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0_260,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antiviral,Levofloxacin covers more gram-positive bacteria,FDA
+Paracetamol,Acetaminophen,Same active ingredient,Statin,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,PubMed
+Paracetamol,Acetaminophen,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,FDA
+Paracetamol,Acetaminophen,Same active ingredient,Anti-inflammatory,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine,Nifedipine,Same mechanism of action,Anti-inflammatory,Used in hypertension and angina,PubMed
+Metformin,Glipizide_25,Alternative for diabetes,Antibiotic,Alternative commonly prescribed in clinical practice,WHO
+Paracetamol,Acetaminophen,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0_20,Nifedipine_0_250,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine,Nifedipine,Same mechanism of action,Proton Pump Inhibitor,Used in hypertension and angina,Custom
+Amoxicillin,Azithromycin,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Metformin,Glipizide,Same mechanism of action,Antidiabetic,Glipizide used if metformin intolerance,PubMed
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antihypertensive,Levofloxacin covers more gram-positive bacteria,WHO
+Amlodipine_0_20,Nifedipine_0_75_275,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine,Nifedipine,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antidiabetic,Alternative commonly prescribed in clinical practice,FDA
+Amoxicillin,Azithromycin,Same mechanism of action,Antibiotic,Chosen when patient has penicillin allergy,Custom
+Metformin_280,Glipizide,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0_80,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,PubMed
+Amoxicillin,Azithromycin,Alternative antibiotic,Antidiabetic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antipsychotic,Levofloxacin covers more gram-positive bacteria,PubMed
+Paracetamol,Acetaminophen,Same active ingredient,Analgesic,Commonly used for mild pain and fever,FDA
+Amoxicillin,Azithromycin,Same mechanism of action,Antibiotic,Chosen when patient has penicillin allergy,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,PubMed
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antidiabetic,Levofloxacin covers more gram-positive bacteria,Custom
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Amoxicillin,Azithromycin,Same mechanism of action,Antipsychotic,Chosen when patient has penicillin allergy,FDA
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,PubMed
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,FDA
+Omeprazole,Pantoprazole,Same mechanism of action,Anti-inflammatory,Used for acid reflux and GERD,FDA
+Paracetamol,Acetaminophen,Same mechanism of action,Analgesic,Commonly used for mild pain and fever,FDA
+Sertraline,Fluoxetine,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antihypertensive,Levofloxacin covers more gram-positive bacteria,WHO
+Amoxicillin,Azithromycin,Same mechanism of action,Analgesic,Chosen when patient has penicillin allergy,FDA
+Sertraline,Fluoxetine,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,FDA
+Sertraline_300,Fluoxetine_300,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Losartan,Valsartan,Same mechanism of action,Proton Pump Inhibitor,Both used in high blood pressure management,WHO
+Sertraline,Fluoxetine,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,WHO
+Sertraline,Fluoxetine,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Paracetamol,Acetaminophen_50,Same active ingredient,Anti-inflammatory,Commonly used for mild pain and fever,Custom
+Paracetamol,Acetaminophen,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,WHO
+Amoxicillin,Azithromycin,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,PubMed
+Paracetamol,Acetaminophen,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,PubMed
+Amoxicillin,Azithromycin,Alternative antibiotic,Proton Pump Inhibitor,Chosen when patient has penicillin allergy,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,FDA
+Sertraline,Fluoxetine,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Metformin_40,Glipizide,Alternative for diabetes,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,Custom
+Sertraline,Fluoxetine,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,PubMed
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Statin,Levofloxacin covers more gram-positive bacteria,WHO
+Ciprofloxacin_320,Levofloxacin,Broader coverage alternative,Antidiabetic,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine,Nifedipine,Same mechanism of action,Antidepressant,Used in hypertension and angina,FDA
+Sertraline,Fluoxetine,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,Custom
+Sertraline,Fluoxetine,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine,Nifedipine_325,Same class substitution,Statin,Used in hypertension and angina,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,FDA
+Sertraline,Fluoxetine,Alternative SSRI,Anti-inflammatory,Alternative commonly prescribed in clinical practice,PubMed
+Metformin_40,Glipizide,Alternative for diabetes,Antidepressant,Alternative commonly prescribed in clinical practice,Custom
+Metformin,Glipizide,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,Custom
+Paracetamol,Acetaminophen,Same active ingredient,Antipsychotic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0_80,Nifedipine_0,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,PubMed
+Omeprazole,Pantoprazole,Same mechanism of action,Antibiotic,Used for acid reflux and GERD,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,FDA
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antipsychotic,Levofloxacin covers more gram-positive bacteria,PubMed
+Sertraline,Fluoxetine,Alternative SSRI,Analgesic,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,Custom
+Amoxicillin_340,Azithromycin,Alternative antibiotic,Antidiabetic,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,Custom
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antihypertensive,Levofloxacin covers more gram-positive bacteria,WHO
+Amoxicillin,Azithromycin,Same mechanism of action,Antidepressant,Chosen when patient has penicillin allergy,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine,Nifedipine,Same mechanism of action,Antibiotic,Used in hypertension and angina,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,FDA
+Paracetamol,Acetaminophen,Same mechanism of action,Proton Pump Inhibitor,Commonly used for mild pain and fever,FDA
+Amlodipine_0,Nifedipine_0_350,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,FDA
+Amoxicillin,Azithromycin,Same mechanism of action,Antibiotic,Chosen when patient has penicillin allergy,FDA
+Sertraline_200,Fluoxetine_200,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,PubMed
+Paracetamol,Acetaminophen,Same mechanism of action,Antidiabetic,Commonly used for mild pain and fever,WHO
+Atorvastatin,Simvastatin,Same mechanism of action,Statin,Used to lower cholesterol; simvastatin slightly weaker,PubMed
+Amlodipine_0,Nifedipine_0_125,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,WHO
+Sertraline,Fluoxetine,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0_125,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine,Nifedipine,Same mechanism of action,Analgesic,Used in hypertension and angina,WHO
+Sertraline,Fluoxetine,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,PubMed
+Losartan_360,Valsartan,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,WHO
+Amoxicillin,Azithromycin,Alternative antibiotic,Antibiotic,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,PubMed
+Losartan,Valsartan,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,FDA
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Analgesic,Levofloxacin covers more gram-positive bacteria,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,FDA
+Amoxicillin,Azithromycin,Alternative antibiotic,Antipsychotic,Chosen when patient has penicillin allergy,FDA
+Amlodipine,Nifedipine,Same mechanism of action,Statin,Used in hypertension and angina,WHO
+Sertraline,Fluoxetine,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0_375,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,WHO
+Amoxicillin,Azithromycin,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,FDA
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antibiotic,Levofloxacin covers more gram-positive bacteria,Custom
+Amoxicillin,Azithromycin,Same mechanism of action,Antidiabetic,Chosen when patient has penicillin allergy,FDA
+Amoxicillin,Azithromycin,Alternative antibiotic,Antipsychotic,Chosen when patient has penicillin allergy,WHO
+Amlodipine_0_380,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,FDA
+Sertraline,Fluoxetine,Alternative SSRI,Antihypertensive,Alternative commonly prescribed in clinical practice,WHO
+Paracetamol,Acetaminophen,Same active ingredient,Antipsychotic,Alternative commonly prescribed in clinical practice,PubMed
+Paracetamol,Acetaminophen,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,PubMed
+Amoxicillin,Azithromycin,Alternative antibiotic,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,Custom
+Paracetamol,Acetaminophen,Same mechanism of action,Antiviral,Commonly used for mild pain and fever,FDA
+Amlodipine,Nifedipine,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Antihypertensive,Fluoxetine often used in younger patients,PubMed
+Metformin,Glipizide,Alternative for diabetes,Statin,Glipizide used if metformin intolerance,FDA
+Paracetamol,Acetaminophen_50,Same active ingredient,Antipsychotic,Alternative commonly prescribed in clinical practice,PubMed
+Paracetamol,Acetaminophen,Same mechanism of action,Antidepressant,Commonly used for mild pain and fever,PubMed
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antihypertensive,Alternative commonly prescribed in clinical practice,FDA
+Sertraline_200,Fluoxetine_200,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0_100,Nifedipine_0_100,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,WHO
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antidiabetic,Levofloxacin covers more gram-positive bacteria,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,Custom
+Sertraline_400,Fluoxetine_400,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Ciprofloxacin_320,Levofloxacin,Broader coverage alternative,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,FDA
+Paracetamol,Acetaminophen,Same mechanism of action,Analgesic,Commonly used for mild pain and fever,Custom
+Amlodipine_0_20,Nifedipine_0_75_275,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine,Nifedipine,Same mechanism of action,Antiviral,Used in hypertension and angina,PubMed
+Amoxicillin,Azithromycin,Alternative antibiotic,Antibiotic,Chosen when patient has penicillin allergy,PubMed
+Amoxicillin,Azithromycin,Alternative antibiotic,Statin,Chosen when patient has penicillin allergy,FDA
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,PubMed
+Metformin_40,Glipizide,Alternative for diabetes,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,FDA
+Omeprazole,Pantoprazole,Same class substitution,Antihypertensive,Used for acid reflux and GERD,Custom
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0_100,Nifedipine_0_100,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Paracetamol,Acetaminophen,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,WHO
+Atorvastatin,Simvastatin,Same mechanism of action,Antiviral,Used to lower cholesterol; simvastatin slightly weaker,FDA
+Sertraline,Fluoxetine,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,FDA
+Paracetamol,Acetaminophen,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,Custom
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0_420,Nifedipine_0,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,FDA
+Metformin,Glipizide_25,Alternative for diabetes,Statin,Alternative commonly prescribed in clinical practice,WHO
+Paracetamol,Acetaminophen,Same mechanism of action,Antiviral,Commonly used for mild pain and fever,FDA
+Paracetamol,Acetaminophen,Same mechanism of action,Anti-inflammatory,Commonly used for mild pain and fever,Custom
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,FDA
+Paracetamol,Acetaminophen_425,Same mechanism of action,Antiviral,Commonly used for mild pain and fever,WHO
+Amoxicillin,Azithromycin,Same mechanism of action,Statin,Chosen when patient has penicillin allergy,Custom
+Atorvastatin,Simvastatin,Same mechanism of action,Antihypertensive,Used to lower cholesterol; simvastatin slightly weaker,Custom
+Sertraline,Fluoxetine,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,FDA
+Sertraline_60,Fluoxetine,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,FDA
+Sertraline,Fluoxetine,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,FDA
+Paracetamol,Acetaminophen,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine,Nifedipine,Same mechanism of action,Antihypertensive,Used in hypertension and angina,FDA
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,FDA
+Paracetamol,Acetaminophen,Same mechanism of action,Analgesic,Commonly used for mild pain and fever,Custom
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,Custom
+Metformin,Glipizide,Alternative for diabetes,Antidiabetic,Glipizide used if metformin intolerance,FDA
+Paracetamol_440,Acetaminophen,Same active ingredient,Antiviral,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,PubMed
+Ciprofloxacin,Levofloxacin,Broader coverage alternative,Antiviral,Levofloxacin covers more gram-positive bacteria,FDA
+Amoxicillin,Azithromycin,Alternative antibiotic,Analgesic,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine_0_80,Nifedipine_0,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,FDA
+Paracetamol,Acetaminophen,Same mechanism of action,Antihypertensive,Commonly used for mild pain and fever,WHO
+Sertraline_300,Fluoxetine_300,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,Custom
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0_125,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,Custom
+Atorvastatin,Simvastatin_150,Same mechanism of action,Antiviral,Used to lower cholesterol; simvastatin slightly weaker,Custom
+Paracetamol,Acetaminophen_450,Same mechanism of action,Analgesic,Commonly used for mild pain and fever,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,PubMed
+Paracetamol,Acetaminophen,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0,Nifedipine_0,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,FDA
+Paracetamol,Acetaminophen,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,FDA
+Amlodipine,Nifedipine,Same mechanism of action,Antidepressant,Used in hypertension and angina,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,Custom
+Amoxicillin,Azithromycin,Same mechanism of action,Proton Pump Inhibitor,Chosen when patient has penicillin allergy,PubMed
+Amlodipine_0_20,Nifedipine_0,Same mechanism of action,Antidiabetic,Alternative commonly prescribed in clinical practice,WHO
+Ibuprofen,Naproxen,Same mechanism of action,Antihypertensive,Used for pain and inflammation; longer half-life for naproxen,WHO
+Amlodipine_460,Nifedipine,Same mechanism of action,Anti-inflammatory,Alternative commonly prescribed in clinical practice,WHO
+Paracetamol,Acetaminophen,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,FDA
+Amoxicillin,Azithromycin,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,WHO
+Metformin,Glipizide,Alternative for diabetes,Antidepressant,Glipizide used if metformin intolerance,Custom
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Antidepressant,Fluoxetine often used in younger patients,Custom
+Amlodipine,Nifedipine,Same class substitution,Antiviral,Used in hypertension and angina,WHO
+Metformin,Glipizide_25,Alternative for diabetes,Analgesic,Glipizide used if metformin intolerance,FDA
+Ibuprofen,Naproxen,Same mechanism of action,Antibiotic,Alternative commonly prescribed in clinical practice,FDA
+Sertraline,Fluoxetine,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,WHO
+Amlodipine_0,Nifedipine_0_125,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,FDA
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,Custom
+Sertraline,Fluoxetine,Alternative SSRI,Antipsychotic,Alternative commonly prescribed in clinical practice,PubMed
+Amoxicillin,Azithromycin,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,PubMed
+Sertraline,Fluoxetine,Same mechanism of action,Statin,Alternative commonly prescribed in clinical practice,Custom
+Ciprofloxacin,Levofloxacin_475,Broader coverage alternative,Antidepressant,Levofloxacin covers more gram-positive bacteria,FDA
+Ciprofloxacin,Levofloxacin,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,FDA
+Losartan,Valsartan,Same mechanism of action,Antihypertensive,Alternative commonly prescribed in clinical practice,PubMed
+Amlodipine_0_260,Nifedipine_0,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,Custom
+Losartan,Valsartan,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,PubMed
+Amoxicillin_480,Azithromycin,Same mechanism of action,Proton Pump Inhibitor,Alternative commonly prescribed in clinical practice,FDA
+Amoxicillin,Azithromycin,Same mechanism of action,Antidepressant,Alternative commonly prescribed in clinical practice,FDA
+Atorvastatin,Simvastatin,Same mechanism of action,Antidiabetic,Used to lower cholesterol; simvastatin slightly weaker,FDA
+Ciprofloxacin,Levofloxacin_475,Same mechanism of action,Antihypertensive,Levofloxacin covers more gram-positive bacteria,WHO
+Paracetamol,Acetaminophen_425,Same mechanism of action,Antiviral,Alternative commonly prescribed in clinical practice,WHO
+Sertraline_60,Fluoxetine,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,FDA
+Ibuprofen,Naproxen,Same mechanism of action,Antibiotic,Used for pain and inflammation; longer half-life for naproxen,Custom
+Amoxicillin,Azithromycin,Alternative antibiotic,Antihypertensive,Alternative commonly prescribed in clinical practice,Custom
+Sertraline,Fluoxetine,Same mechanism of action,Antipsychotic,Alternative commonly prescribed in clinical practice,WHO
+Sertraline,Fluoxetine,Same mechanism of action,Analgesic,Alternative commonly prescribed in clinical practice,FDA

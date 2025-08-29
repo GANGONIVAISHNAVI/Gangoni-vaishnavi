@@ -1,0 +1,81 @@
+drug_name,health_condition,recommended_dose,unit,frequency,max_daily_dose,notes,source
+Paracetamol,Liver Disease,250,mg,twice daily,500 mg,Reduce dose due to liver,WHO Guidelines
+Paracetamol,Kidney Disease,500,mg,twice daily,1000 mg,Use caution in renal impairment,WHO Guidelines
+Ibuprofen,Liver Disease,100,mg,once daily,200 mg,Reduce dose due to liver,WHO Guidelines
+Ibuprofen,Kidney Disease,50,mg,once daily,100 mg,Avoid long-term use in renal patients,WHO Guidelines
+Amoxicillin,Liver Disease,250,mg,thrice daily,750 mg,Standard dose,WHO Guidelines
+Amoxicillin,Kidney Disease,250,mg,twice daily,500 mg,Adjust dose for renal impairment,WHO Guidelines
+Metformin,Liver Disease,500,mg,once daily,1000 mg,Avoid if severe liver disease,WHO Guidelines
+Metformin,Kidney Disease,250,mg,once daily,500 mg,Reduce dose in renal impairment,WHO Guidelines
+Atorvastatin,Liver Disease,10,mg,once daily,20 mg,Monitor liver function,WHO Guidelines
+Atorvastatin,Kidney Disease,10,mg,once daily,20 mg,Use caution in severe renal impairment,WHO Guidelines
+Ciprofloxacin,Liver Disease,250,mg,twice daily,500 mg,Monitor liver enzymes,WHO Guidelines
+Ciprofloxacin,Kidney Disease,125,mg,twice daily,250 mg,Reduce dose for renal impairment,WHO Guidelines
+Diazepam,Liver Disease,2,mg,once daily,4 mg,Avoid in severe liver disease,WHO Guidelines
+Diazepam,Kidney Disease,2,mg,once daily,4 mg,Reduce dose in renal impairment,WHO Guidelines
+Omeprazole,Liver Disease,20,mg,once daily,40 mg,Monitor for hepatotoxicity,WHO Guidelines
+Omeprazole,Kidney Disease,20,mg,once daily,40 mg,Standard dose,WHO Guidelines
+Losartan,Liver Disease,25,mg,once daily,50 mg,Reduce dose if hepatic impairment,WHO Guidelines
+Losartan,Kidney Disease,25,mg,once daily,50 mg,Monitor renal function,WHO Guidelines
+Azithromycin,Liver Disease,250,mg,once daily,500 mg,Reduce dose if liver impairment,WHO Guidelines
+Azithromycin,Kidney Disease,250,mg,once daily,500 mg,Standard dose,WHO Guidelines
+Insulin,Diabetes Type 1,10,units,once daily,20 units,Adjust per blood sugar,WHO Guidelines
+Insulin,Diabetes Type 2,5,units,once daily,15 units,Start low and titrate,WHO Guidelines
+Metoprolol,Liver Disease,25,mg,twice daily,50 mg,Reduce dose for liver impairment,WHO Guidelines
+Metoprolol,Kidney Disease,25,mg,twice daily,50 mg,Standard dose,WHO Guidelines
+Simvastatin,Liver Disease,10,mg,once daily,20 mg,Monitor liver enzymes,WHO Guidelines
+Simvastatin,Kidney Disease,10,mg,once daily,20 mg,Standard dose,WHO Guidelines
+Furosemide,Liver Disease,20,mg,once daily,40 mg,Use with caution,WHO Guidelines
+Furosemide,Kidney Disease,20,mg,once daily,40 mg,Monitor renal function,WHO Guidelines
+Hydrochlorothiazide,Liver Disease,12.5,mg,once daily,25 mg,Standard dose,WHO Guidelines
+Hydrochlorothiazide,Kidney Disease,12.5,mg,once daily,25 mg,Reduce dose if renal impairment,WHO Guidelines
+Levothyroxine,Hypothyroidism,50,mcg,once daily,100 mcg,Adjust per TSH,WHO Guidelines
+Levothyroxine,Liver Disease,25,mcg,once daily,50 mcg,Reduce dose if hepatic impairment,WHO Guidelines
+Prednisone,Liver Disease,5,mg,once daily,10 mg,Reduce dose for liver impairment,WHO Guidelines
+Prednisone,Kidney Disease,5,mg,once daily,10 mg,Standard dose,WHO Guidelines
+Warfarin,Liver Disease,2,mg,once daily,4 mg,Monitor INR closely,WHO Guidelines
+Warfarin,Kidney Disease,2,mg,once daily,4 mg,Standard dose,WHO Guidelines
+Clopidogrel,Liver Disease,75,mg,once daily,150 mg,Monitor liver enzymes,WHO Guidelines
+Clopidogrel,Kidney Disease,75,mg,once daily,150 mg,Standard dose,WHO Guidelines
+Citalopram,Liver Disease,10,mg,once daily,20 mg,Reduce dose if hepatic impairment,WHO Guidelines
+Citalopram,Kidney Disease,10,mg,once daily,20 mg,Standard dose,WHO Guidelines
+Sertraline,Liver Disease,25,mg,once daily,50 mg,Monitor liver function,WHO Guidelines
+Sertraline,Kidney Disease,25,mg,once daily,50 mg,Standard dose,WHO Guidelines
+Gabapentin,Liver Disease,100,mg,twice daily,200 mg,Standard dose,WHO Guidelines
+Gabapentin,Kidney Disease,50,mg,twice daily,100 mg,Reduce dose for renal impairment,WHO Guidelines
+Alprazolam,Liver Disease,0.25,mg,once daily,0.5 mg,Avoid if severe liver disease,WHO Guidelines
+Alprazolam,Kidney Disease,0.25,mg,once daily,0.5 mg,Reduce dose if renal impairment,WHO Guidelines
+Montelukast,Liver Disease,4,mg,once daily,10 mg,Standard dose,WHO Guidelines
+Montelukast,Kidney Disease,4,mg,once daily,10 mg,Standard dose,WHO Guidelines
+Levocetirizine,Liver Disease,2.5,mg,once daily,5 mg,Standard dose,WHO Guidelines
+Levocetirizine,Kidney Disease,2.5,mg,once daily,5 mg,Standard dose,WHO Guidelines
+Cetirizine,Liver Disease,5,mg,once daily,10 mg,Standard dose,WHO Guidelines
+Cetirizine,Kidney Disease,5,mg,once daily,10 mg,Standard dose,WHO Guidelines
+Ranitidine,Liver Disease,75,mg,twice daily,150 mg,Use with caution,WHO Guidelines
+Ranitidine,Kidney Disease,75,mg,twice daily,150 mg,Standard dose,WHO Guidelines
+Esomeprazole,Liver Disease,20,mg,once daily,40 mg,Monitor liver function,WHO Guidelines
+Esomeprazole,Kidney Disease,20,mg,once daily,40 mg,Standard dose,WHO Guidelines
+Metoclopramide,Liver Disease,5,mg,three times daily,15 mg,Reduce dose for liver,WHO Guidelines
+Metoclopramide,Kidney Disease,5,mg,three times daily,15 mg,Reduce dose for renal impairment,WHO Guidelines
+Risperidone,Liver Disease,1,mg,once daily,2 mg,Monitor liver function,WHO Guidelines
+Risperidone,Kidney Disease,0.5,mg,once daily,1 mg,Reduce dose if renal impairment,WHO Guidelines
+Olanzapine,Liver Disease,2.5,mg,once daily,5 mg,Monitor liver function,WHO Guidelines
+Olanzapine,Kidney Disease,2.5,mg,once daily,5 mg,Reduce dose if renal impairment,WHO Guidelines
+Quetiapine,Liver Disease,25,mg,once daily,50 mg,Monitor liver function,WHO Guidelines
+Quetiapine,Kidney Disease,25,mg,once daily,50 mg,Reduce dose if renal impairment,WHO Guidelines
+Fluoxetine,Liver Disease,10,mg,once daily,20 mg,Monitor liver function,WHO Guidelines
+Fluoxetine,Kidney Disease,10,mg,once daily,20 mg,Standard dose,WHO Guidelines
+Duloxetine,Liver Disease,20,mg,once daily,40 mg,Monitor liver function,WHO Guidelines
+Duloxetine,Kidney Disease,20,mg,once daily,40 mg,Standard dose,WHO Guidelines
+Lorazepam,Liver Disease,0.5,mg,once daily,1 mg,Avoid in severe liver disease,WHO Guidelines
+Lorazepam,Kidney Disease,0.5,mg,once daily,1 mg,Reduce dose if renal impairment,WHO Guidelines
+Clarithromycin,Liver Disease,250,mg,twice daily,500 mg,Reduce dose for liver,WHO Guidelines
+Clarithromycin,Kidney Disease,250,mg,twice daily,500 mg,Reduce dose for renal impairment,WHO Guidelines
+Levofloxacin,Liver Disease,250,mg,once daily,500 mg,Monitor liver enzymes,WHO Guidelines
+Levofloxacin,Kidney Disease,250,mg,once daily,500 mg,Reduce dose for renal impairment,WHO Guidelines
+Doxycycline,Liver Disease,100,mg,twice daily,200 mg,Standard dose,WHO Guidelines
+Doxycycline,Kidney Disease,100,mg,twice daily,200 mg,Standard dose,WHO Guidelines
+Hydroxychloroquine,Liver Disease,200,mg,once daily,400 mg,Monitor liver function,WHO Guidelines
+Hydroxychloroquine,Kidney Disease,200,mg,once daily,400 mg,Reduce dose if renal impairment,WHO Guidelines
+Aspirin,Liver Disease,75,mg,once daily,150 mg,Use caution in liver disease,WHO Guidelines
+Aspirin,Kidney Disease,75,mg,once daily,150 mg,Reduce dose in renal impairment,WHO Guidelines

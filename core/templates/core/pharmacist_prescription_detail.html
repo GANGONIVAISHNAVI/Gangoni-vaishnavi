@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prescription Details</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+<div class="max-w-5xl mx-auto mt-8 p-6 bg-white rounded-2xl shadow">
+  <h1 class="text-2xl font-bold mb-6">Prescription Details</h1>
+
+  <!-- Patient Info -->
+  <div class="mb-6">
+    <h2 class="text-lg font-semibold mb-2">Patient Information</h2>
+    <p><span class="font-semibold">Name:</span> {{ prescription.patient_name }}</p>
+    <p><span class="font-semibold">Age:</span> {{ prescription.patient_age }}</p>
+    {% if prescription.health_condition %}
+      <p><span class="font-semibold">Condition:</span> {{ prescription.health_condition }}</p>
+    {% endif %}
+  </div>
+
+  <!-- Doctor Info -->
+  <div class="mb-6">
+    <h2 class="text-lg font-semibold mb-2">Doctor</h2>
+    <p>Dr. {{ prescription.doctor.username }}</p>
+    <p><span class="font-semibold">Created at:</span> {{ prescription.created_at|date:"Y-m-d H:i" }}</p>
+  </div>
+
+  <!-- Medicines -->
+  <div class="mb-6">
+    <h2 class="text-lg font-semibold mb-2">Medicines</h2>
+    <table class="w-full border rounded-lg overflow-hidden">
+      <thead class="bg-gray-100">
+        <tr>
+          <th class="px-4 py-2 text-left">Drug</th>
+          <th class="px-4 py-2 text-left">Dosage</th>
+          <th class="px-4 py-2 text-left">Frequency</th>
+          <th class="px-4 py-2 text-left">Duration</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y">
+        {% for i in prescription.items.all %}
+        <tr>
+          <td class="px-4 py-2">{{ i.drug_name }}</td>
+          <td class="px-4 py-2">{{ i.dosage }}</td>
+          <td class="px-4 py-2">{{ i.frequency }}</td>
+          <td class="px-4 py-2">{{ i.duration }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="4" class="px-4 py-2 text-center text-gray-500">No medicines found</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {% if report %}
+  <!-- Analysis Report -->
+  <div class="mb-6">
+    <h2 class="text-lg font-semibold mb-2">Analysis Report</h2>
+
+    <!-- Drug Interactions -->
+    <div class="mb-4">
+      <h3 class="font-medium mb-2">Drug Interactions</h3>
+      {% if report.interactions %}
+        <ul class="space-y-1">
+          {% for it in report.interactions %}
+            <li>
+              <span class="font-semibold">{{ it.drug_a }} × {{ it.drug_b }}</span>
+              <span class="px-2 py-1 rounded text-xs 
+                {% if it.severity == 'low' %} bg-green-200 text-green-800 
+                {% elif it.severity == 'moderate' %} bg-yellow-200 text-yellow-800 
+                {% elif it.severity == 'high' %} bg-red-200 text-red-800 {% endif %}">
+                {{ it.severity|upper }}
+              </span>
+              {% if it.mechanism %}• {{ it.mechanism }}{% endif %}
+              {% if it.clinical_management %}• {{ it.clinical_management }}{% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+      {% else %}
+        <p class="text-green-700">No harmful interactions detected.</p>
+      {% endif %}
+    </div>
+
+    <!-- Dosage Issues -->
+    <div class="mb-4">
+      <h3 class="font-medium mb-2">Dosage Issues</h3>
+      {% for d in report.dosage_issues %}
+        <div class="border p-2 rounded mb-2">
+          <div class="font-semibold">{{ d.drug }}</div>
+          {% if d.issue %}
+            <p class="text-red-600">{{ d.issue }}</p>
+          {% else %}
+            <p class="text-sm text-gray-700">
+              Suggested Dose: {{ d.suggested.recommended_dose }} • Frequency: {{ d.suggested.frequency }}
+            </p>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+
+    <!-- Alternatives -->
+    <div class="mb-4">
+      <h3 class="font-medium mb-2">Alternatives</h3>
+      {% for a in report.alternatives %}
+        <div class="border p-2 rounded mb-2">
+          <div class="font-semibold">{{ a.drug }}</div>
+          <ul class="list-disc ml-5 text-sm">
+            {% for alt in a.alternatives %}
+              <li>{{ alt.alternative }}{% if alt.reason %} — {{ alt.reason }}{% endif %}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      {% endfor %}
+    </div>
+
+    <!-- Pharmacist Status -->
+    <div class="mt-4">
+      <h3 class="font-medium mb-2">Pharmacist Decision</h3>
+      {% if report.pharmacist_status == "pending" %}
+        <span class="px-3 py-1 rounded-lg bg-yellow-200 text-yellow-800">PENDING</span>
+      {% elif report.pharmacist_status == "accepted" %}
+        <span class="px-3 py-1 rounded-lg bg-green-200 text-green-800">ACCEPTED</span>
+      {% elif report.pharmacist_status == "rejected" %}
+        <span class="px-3 py-1 rounded-lg bg-red-200 text-red-800">REJECTED</span>
+        {% if report.pharmacist_remark %}
+          <p class="text-gray-700 text-sm mt-1">Remark: {{ report.pharmacist_remark }}</p>
+        {% endif %}
+      {% endif %}
+    </div>
+
+  </div>
+  {% endif %}
+
+  <!-- Approve / Reject Buttons -->
+  <form method="post" class="flex space-x-4 mt-6">
+    {% csrf_token %}
+    <button type="submit" name="action" value="accept"
+      class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700">
+      Accept
+    </button>
+    <button type="submit" name="action" value="reject"
+      class="px-4 py-2 bg-red-600 text-white rounded-lg hover:bg-red-700">
+      Reject
+    </button>
+    <a href="{% url 'pharmacist_dashboard' %}" 
+      class="px-4 py-2 bg-gray-200 rounded-lg hover:bg-gray-300">
+      Back
+    </a>
+  </form>
+
+</div>
+</body>
+</html>
